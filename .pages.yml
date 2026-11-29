@@ -21,6 +21,7 @@ content:
         options:
           values: [GUIDE, EVENT, NEWS, TOOLS, REVIEW]
       - { name: cover, label: صورة الغلاف, type: image }
+      - { name: guide, label: "دليل الزائر (اختياري): japan أو saudi", type: select, options: { values: [japan, saudi] } }
       - { name: body, label: المحتوى, type: rich-text }
 
   - name: posts_en
@@ -40,6 +41,7 @@ content:
         options:
           values: [GUIDE, EVENT, NEWS, TOOLS, REVIEW]
       - { name: cover, label: Cover image, type: image }
+      - { name: guide, label: "Visitor guide (optional): japan or saudi", type: select, options: { values: [japan, saudi] } }
       - { name: body, label: Content, type: rich-text }
 
   - name: posts_ja
@@ -59,6 +61,7 @@ content:
         options:
           values: [GUIDE, EVENT, NEWS, TOOLS, REVIEW]
       - { name: cover, label: Cover image, type: image }
+      - { name: guide, label: "Visitor guide (optional): japan or saudi", type: select, options: { values: [japan, saudi] } }
       - { name: body, label: Content, type: rich-text }
 
   - name: achievements
