@@ -1,0 +1,16 @@
+{%- comment -%} قسم «دليل الزائر» في الصفحة الرئيسية — بطاقتان من _data/guides.yml {%- endcomment -%}
+{%- assign gui = site.data.guides.ui[L] -%}
+<section id="guide"><div class="wrap">
+  <div class="head"><div><span class="tag plate">BAY 04 · VISITOR GUIDE</span><h2>{{ gui.section_title }}</h2><p>{{ gui.section_sub }}</p></div></div>
+  <div class="guides">
+    {%- for g in site.data.guides.list %}{% assign gt = g[L] %}
+    <a class="panel guide-card" href="{{ t.home_url | append: 'guide/' | append: g.key | append: '/' | relative_url }}">
+      <span class="tag">GUIDE · {{ g.code }}</span>
+      <span class="gflag" aria-hidden="true">{{ g.flag }}</span>
+      <h3>{{ gt.title }}</h3>
+      <p>{{ gt.card }}</p>
+      <span class="more">{{ gui.open }}</span>
+    </a>
+    {%- endfor %}
+  </div>
+</div></section>
