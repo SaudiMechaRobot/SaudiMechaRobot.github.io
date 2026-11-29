@@ -1,45 +1,53 @@
 # دليل الزائر — نصوص قسم الصفحة الرئيسية وصفحتي الدليل بثلاث لغات
-# - order: ترتيب البطاقتين
+# الدليل مبني على تجربة شخصية، بطابع ثقافي وتراثي رسمي
 # - soon: عناوين بطاقات «قريبًا» (تختفي تلقائيًا عند نشر أول مقال بوسم guide)
 # - links: معلومات سريعة — روابط رسمية فقط. src_lang: لغة الصفحة الرسمية إن اختلفت عن لغة الموقع
+# - tips: آداب بسيطة (نقاط قصيرة)
+# - help: عند حدوث مشكلة (أرقام وروابط رسمية)
 # لربط مقال بالدليل: أضف في رأس المقال (بالثلاث لغات) السطر  guide: japan  أو  guide: saudi
 
 ui:
   ar:
     section_title: دليل الزائر
-    section_sub: خلاصة تجاربنا في السفر بين السعودية واليابان، مع روابط رسمية وما يحتاجه الزائر قبل رحلته.
+    section_sub: من تجربتي الشخصية في السفر والتعرّف على الثقافة والتراث بين السعودية واليابان، مع روابط رسمية وما يحتاجه الزائر قبل رحلته.
     open: افتح الدليل ←
     quick_title: معلومات سريعة
     quick_sub: روابط من الجهات الرسمية فقط، فراجعها قبل السفر لأن الأنظمة قد تتغير.
+    tips_title: آداب بسيطة
+    help_title: عند حدوث مشكلة
+    help_sub: احفظ هذه الأرقام قبل السفر.
     articles_title: مقالات الدليل
     soon: قريبًا
     soon_text: مقال جديد في الطريق.
     other: الدليل الآخر
-    back: كل الأدلة
     crumb_home: الرئيسية
   en:
     section_title: Visitor Guides
-    section_sub: The essence of our travels between Saudi Arabia and Japan, with official links and what visitors need before their trip.
+    section_sub: From my personal experience of travelling and discovering the culture and heritage of Saudi Arabia and Japan, with official links and what visitors need before their trip.
     open: Open the guide →
     quick_title: Quick facts
     quick_sub: Official sources only. Rules can change, so check them before you travel.
+    tips_title: Simple etiquette
+    help_title: If something goes wrong
+    help_sub: Save these numbers before you travel.
     articles_title: Guide articles
     soon: Coming soon
     soon_text: A new article is on its way.
     other: The other guide
-    back: All guides
     crumb_home: Home
   ja:
     section_title: 旅行ガイド
-    section_sub: サウジアラビアと日本を旅した私たちの経験をもとに、公式リンクと旅の前に役立つ情報をまとめました。
+    section_sub: サウジアラビアと日本を旅し、文化や歴史に触れてきた私自身の経験をもとに、公式リンクと旅の前に役立つ情報をまとめました。
     open: ガイドを見る →
     quick_title: 基本情報
     quick_sub: 公式機関のリンクのみを掲載しています。制度は変更されることがあるため、渡航前に必ずご確認ください。
+    tips_title: 簡単なマナー
+    help_title: 困ったときは
+    help_sub: 渡航前に番号を控えておきましょう。
     articles_title: ガイド記事
     soon: 近日公開
     soon_text: 新しい記事を準備中です。
     other: もう一つのガイド
-    back: ガイド一覧
     crumb_home: ホーム
 
 list:
@@ -48,34 +56,82 @@ list:
     code: JP
     ar:
       title: دليل زيارة اليابان
-      card: خلاصة تجربة سفرنا إلى اليابان، من المدن الكبرى إلى القرى التراثية، مع نصائح عملية للزائر العربي.
-      intro: خلاصة تجربة سفرنا إلى اليابان، من المدن الكبرى إلى القرى التراثية، مع نصائح عملية للزائر العربي. تجد هنا الروابط الرسمية التي تحتاجها قبل السفر، ومقالات من رحلاتنا تُضاف تباعًا.
-      soon: [المدن الكبرى, القرى التراثية, نصائح عملية للزائر العربي]
+      card: خلاصة تجربتي الشخصية في السفر إلى اليابان، من المدن الكبرى إلى القرى التراثية، مع نصائح عملية للزائر العربي.
+      intro: خلاصة تجربتي الشخصية في السفر إلى اليابان، من المدن الكبرى إلى القرى التراثية، مع نصائح عملية للزائر العربي. أركّز هنا على الثقافة والتراث والآداب اليابانية، وعلى ما يحتاجه الزائر المسلم من أماكن الحلال والصلاة، مع روابط رسمية ومقالات تُضاف تباعًا.
+      soon: [المدن التاريخية والقرى التراثية, الثقافة والآداب اليابانية, الطعام الحلال والصلاة في اليابان]
       links:
         - { label: التأشيرة, src: "JAPAN eVISA · وزارة الخارجية اليابانية", url: "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html", src_lang: EN }
         - { label: العملة, src: "الين الياباني · هيئة السياحة اليابانية JNTO", url: "https://www.japan.travel/en/plan/currency/", src_lang: EN }
         - { label: الصلاة والحلال, src: "دليل المسافر المسلم · JNTO", url: "https://www.japan.travel/ar/guide/muslim-travelers/" }
+        - { label: أماكن الحلال حسب المنطقة, src: "أدلة وخرائط المسلمين للمدن والمحافظات · JNTO", url: "https://www.japan.travel/en/my/muslim-guide/links", src_lang: EN }
+        - { label: المصليات, src: "معلومات الصلاة والمصليات · JNTO", url: "https://www.japan.travel/en/my/muslim-guide/salat-information/", src_lang: EN }
         - { label: الآداب العامة, src: "آداب السلوك في اليابان · JNTO", url: "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/", src_lang: EN }
+      tips:
+        - اخلع حذاءك عند دخول البيوت والنُّزل التقليدية (ريوكان) وبعض المعابد والمطاعم.
+        - التزم الهدوء في القطارات والحافلات، وتجنّب المكالمات الهاتفية فيها.
+        - احترم الطابور والدور في كل مكان، من المحطات إلى المطاعم.
+        - البقشيش ليس من ثقافة اليابان، والشكر بلطف يكفي.
+        - سلال المهملات قليلة في الشوارع، فاحتفظ بنفاياتك حتى تجد مكانها المخصص.
+        - استأذن قبل تصوير الأشخاص، والتزم بلوحات منع التصوير في المعابد والمتاحف.
+        - كثير من المطاعم تقدّم الكحول أو مكونات غير حلال، فاسأل عن المكونات أو اختر المطاعم الموثّقة.
+      help:
+        - { label: الشرطة, value: "110" }
+        - { label: الإسعاف والإطفاء, value: "119" }
+        - { label: خط مساعدة الزوار JNTO, value: "050-3816-2787", note: "على مدار الساعة · بالإنجليزية والصينية والكورية", url: "https://www.japan.travel/en/plan/hotline/" }
+        - { label: المستشفيات التي تستقبل الزوار, value: "JNTO", note: "البحث عن منشأة طبية حسب اللغة والتخصص", url: "https://www.jnto.go.jp/emergency/eng/mi_guide.html" }
+        - { label: سفارة المملكة في اليابان, value: "طوكيو", note: "للمواطنين السعوديين عند فقدان الجواز أو الطوارئ", url: "https://embassies.mofa.gov.sa/sites/Japan/EN" }
     en:
       title: Visiting Japan
-      card: The essence of our travels across Japan, from major cities to heritage villages, with practical tips for Arab visitors.
-      intro: The essence of our travels across Japan, from major cities to heritage villages, with practical tips for Arab visitors. Here you will find the official links you need before you travel, with articles from our trips added over time.
-      soon: [Major cities, Heritage villages, Practical tips for Arab visitors]
+      card: The essence of my personal travels across Japan, from major cities to heritage villages, with practical tips for Arab visitors.
+      intro: The essence of my personal travels across Japan, from major cities to heritage villages, with practical tips for Arab visitors. The focus is on Japanese culture, heritage and etiquette, and on what Muslim visitors need for halal food and prayer, with official links and articles added over time.
+      soon: [Historic towns & heritage villages, Japanese culture & etiquette, Halal food & prayer in Japan]
       links:
         - { label: Visa, src: "JAPAN eVISA · Ministry of Foreign Affairs of Japan", url: "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html" }
         - { label: Currency, src: "Japanese yen · Japan National Tourism Organization", url: "https://www.japan.travel/en/plan/currency/" }
         - { label: Prayer & halal, src: "Muslim travelers · JNTO", url: "https://www.japan.travel/en/plan/muslim-travelers/" }
+        - { label: Halal places by region, src: "Muslim guides & maps by city and prefecture · JNTO", url: "https://www.japan.travel/en/my/muslim-guide/links" }
+        - { label: Prayer rooms, src: "Salat information · JNTO", url: "https://www.japan.travel/en/my/muslim-guide/salat-information/" }
         - { label: Etiquette, src: "Japanese manners & etiquette · JNTO", url: "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/" }
+      tips:
+        - Take off your shoes when entering homes, traditional inns (ryokan) and some temples and restaurants.
+        - Keep quiet on trains and buses, and avoid phone calls on board.
+        - Queue and wait your turn everywhere, from stations to restaurants.
+        - Tipping is not part of Japanese culture; a polite thank-you is enough.
+        - Public bins are rare, so keep your rubbish until you find the right place for it.
+        - Ask before photographing people, and respect no-photo signs in temples and museums.
+        - Many restaurants serve alcohol or non-halal ingredients, so ask about ingredients or choose verified places.
+      help:
+        - { label: Police, value: "110" }
+        - { label: Ambulance & fire, value: "119" }
+        - { label: JNTO Japan Visitor Hotline, value: "050-3816-2787", note: "24/7 · English, Chinese, Korean", url: "https://www.japan.travel/en/plan/hotline/" }
+        - { label: Hospitals for visitors, value: "JNTO", note: "Find a medical institution by language and department", url: "https://www.jnto.go.jp/emergency/eng/mi_guide.html" }
+        - { label: Saudi Embassy in Japan, value: "Tokyo", note: "For Saudi citizens: lost passports and emergencies", url: "https://embassies.mofa.gov.sa/sites/Japan/EN" }
     ja:
       title: 日本を訪れる
-      card: 大都市から歴史ある町並みまで、私たちの日本旅行の経験をもとに、アラブからの旅行者に役立つ情報をお届けします。
-      intro: 大都市から歴史ある町並みまで、私たちの日本旅行の経験をもとに、アラブからの旅行者に役立つ情報をお届けします。渡航前に必要な公式リンクと、旅の記事を順次掲載していきます。
-      soon: [大都市, 歴史ある町並み, アラブからの旅行者向けの実用情報]
+      card: 大都市から歴史ある町並みまで、私自身の日本旅行の経験をもとに、アラブからの旅行者に役立つ情報をお届けします。
+      intro: 大都市から歴史ある町並みまで、私自身の日本旅行の経験をもとに、アラブからの旅行者に役立つ情報をお届けします。日本の文化・伝統・マナーと、ムスリム旅行者に必要なハラールの食事や礼拝の情報を中心に、公式リンクと記事を順次掲載していきます。
+      soon: [歴史ある町並みと伝統的な集落, 日本の文化とマナー, 日本のハラール食と礼拝]
       links:
         - { label: ビザ, src: "査証（ビザ）· 外務省", url: "https://www.mofa.go.jp/mofaj/toko/visa/index.html" }
         - { label: 通貨, src: "日本円 · 日本政府観光局（JNTO）", url: "https://www.japan.travel/en/plan/currency/", src_lang: EN }
         - { label: 礼拝とハラール, src: "ムスリム旅行者向け情報 · JNTO", url: "https://www.japan.travel/en/plan/muslim-travelers/", src_lang: EN }
+        - { label: 地域別ハラール情報, src: "都市・都道府県別のムスリム向けガイド · JNTO", url: "https://www.japan.travel/en/my/muslim-guide/links", src_lang: EN }
+        - { label: 礼拝室, src: "礼拝に関する情報 · JNTO", url: "https://www.japan.travel/en/my/muslim-guide/salat-information/", src_lang: EN }
         - { label: マナー, src: "日本のマナーとエチケット · JNTO", url: "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/", src_lang: EN }
+      tips:
+        - 住宅や旅館、一部の寺院や飲食店では靴を脱ぎます。
+        - 電車やバスの中では静かにし、通話は控えます。
+        - 駅から飲食店まで、どこでも列に並んで順番を守ります。
+        - 日本にはチップの習慣がなく、丁寧なお礼で十分です。
+        - 街中のごみ箱は少ないため、ごみは持ち帰るか所定の場所に捨てます。
+        - 人を撮影するときは許可を取り、寺院や博物館の撮影禁止の表示を守ります。
+        - 多くの飲食店でアルコールやハラールでない食材が使われるため、原材料を確認するか認証のある店を選びます。
+      help:
+        - { label: 警察, value: "110" }
+        - { label: 救急・消防, value: "119" }
+        - { label: JNTO ジャパン・ビジター・ホットライン, value: "050-3816-2787", note: "24時間 · 英語・中国語・韓国語", url: "https://www.japan.travel/en/plan/hotline/" }
+        - { label: 外国人旅行者を受け入れる医療機関, value: "JNTO", note: "言語・診療科で医療機関を検索", url: "https://www.jnto.go.jp/emergency/eng/mi_guide.html" }
+        - { label: 駐日サウジアラビア大使館, value: "東京", note: "サウジ国民のパスポート紛失や緊急時", url: "https://embassies.mofa.gov.sa/sites/Japan/EN" }
 
   - key: saudi
     flag: 🇸🇦
@@ -83,30 +139,63 @@ list:
     ar:
       title: دليل زيارة السعودية
       card: جولة بعدسة مصور سعودي هاوٍ بين التراث والطبيعة والمدن، مع ما يحتاجه الزائر لتجربة الضيافة السعودية.
-      intro: جولة بعدسة مصور سعودي هاوٍ بين التراث والطبيعة والمدن، مع ما يحتاجه الزائر لتجربة الضيافة السعودية. تجد هنا الروابط الرسمية التي تحتاجها قبل الزيارة، ومقالات وصور تُضاف تباعًا.
-      soon: [التراث, الطبيعة والمدن, الضيافة السعودية]
+      intro: جولة بعدسة مصور سعودي هاوٍ بين التراث والطبيعة والمدن، مع ما يحتاجه الزائر لتجربة الضيافة السعودية. أشارك هنا من تجربتي الشخصية المواقع التراثية والعادات والآداب، مع روابط رسمية ومقالات وصور تُضاف تباعًا.
+      soon: [المواقع التراثية, الطبيعة والمدن, الضيافة السعودية والقهوة]
       links:
         - { label: التأشيرة, src: "منصة التأشيرة السياحية · Visit Saudi", url: "https://visa.visitsaudi.com/" }
         - { label: العملة, src: "الريال السعودي وطرق الدفع · Visit Saudi", url: "https://www.visitsaudi.com/ar/stories/currencies-and-payments" }
         - { label: الصلاة والحلال, src: "الدين والصلاة في السعودية · Visit Saudi", url: "https://www.visitsaudi.com/ar/stories/religion-in-saudi-a-guide-to-islam" }
         - { label: الآداب العامة, src: "الأنظمة والآداب · Visit Saudi", url: "https://www.visitsaudi.com/ar/about-saudi" }
+      tips:
+        - التزم باللباس المحتشم في الأماكن العامة.
+        - قد تُغلق بعض المحلات لفترة قصيرة وقت الصلاة.
+        - القهوة السعودية والتمر رمز الضيافة، ويؤخذ الفنجان باليد اليمنى، وهزّه يعني الاكتفاء.
+        - استأذن قبل تصوير الأشخاص، خصوصًا النساء والعائلات.
+        - عطلة نهاية الأسبوع يوما الجمعة والسبت.
+      help:
+        - { label: الرقم الموحد للطوارئ, value: "911", note: "الرياض ومكة المكرمة والمنطقة الشرقية" }
+        - { label: الشرطة, value: "999" }
+        - { label: الإسعاف, value: "997" }
+        - { label: مساعدة السياح, value: "Visit Saudi", note: "خدمة الدعم الرسمية للزوار", url: "https://help.visitsaudi.com/" }
     en:
       title: Visiting Saudi Arabia
       card: A journey through heritage, nature and cities through the lens of a Saudi amateur photographer, with essentials for experiencing Saudi hospitality.
-      intro: A journey through heritage, nature and cities through the lens of a Saudi amateur photographer, with essentials for experiencing Saudi hospitality. Here you will find the official links you need before your visit, with articles and photos added over time.
-      soon: [Heritage, Nature & cities, Saudi hospitality]
+      intro: A journey through heritage, nature and cities through the lens of a Saudi amateur photographer, with essentials for experiencing Saudi hospitality. From my personal experience, I share heritage sites, customs and etiquette, with official links and articles and photos added over time.
+      soon: [Heritage sites, Nature & cities, Saudi hospitality & coffee]
       links:
         - { label: Visa, src: "Tourist eVisa portal · Visit Saudi", url: "https://visa.visitsaudi.com/" }
         - { label: Currency, src: "Saudi riyal & payments · Visit Saudi", url: "https://www.visitsaudi.com/en/stories/currencies-and-payments" }
         - { label: Prayer & halal, src: "Religion in Saudi: a guide to Islam · Visit Saudi", url: "https://www.visitsaudi.com/en/stories/religion-in-saudi-a-guide-to-islam" }
         - { label: Etiquette, src: "Laws & etiquette · Visit Saudi", url: "https://www.visitsaudi.com/en/about-saudi" }
+      tips:
+        - Dress modestly in public places.
+        - Some shops close briefly at prayer times.
+        - Saudi coffee and dates are the symbol of hospitality; take the cup with your right hand, and gently shake it when you have had enough.
+        - Ask before photographing people, especially women and families.
+        - The weekend is Friday and Saturday.
+      help:
+        - { label: Unified emergency number, value: "911", note: "Riyadh, Makkah and the Eastern Province" }
+        - { label: Police, value: "999" }
+        - { label: Ambulance, value: "997" }
+        - { label: Tourist help, value: "Visit Saudi", note: "Official visitor support", url: "https://help.visitsaudi.com/" }
     ja:
       title: サウジアラビアを訪れる
       card: サウジアラビア人アマチュア写真家のレンズを通して、歴史遺産や自然、街の魅力と、サウジのおもてなしを体験するための情報をご紹介します。
-      intro: サウジアラビア人アマチュア写真家のレンズを通して、歴史遺産や自然、街の魅力と、サウジのおもてなしを体験するための情報をご紹介します。訪問前に必要な公式リンクと、記事や写真を順次掲載していきます。
-      soon: [歴史遺産, 自然と街, サウジのおもてなし]
+      intro: サウジアラビア人アマチュア写真家のレンズを通して、歴史遺産や自然、街の魅力と、サウジのおもてなしを体験するための情報をご紹介します。私自身の経験から、歴史遺産や習慣・マナーをお伝えし、公式リンクと記事や写真を順次掲載していきます。
+      soon: [歴史遺産, 自然と街, サウジのおもてなしとコーヒー]
       links:
         - { label: ビザ, src: "観光eVisa · Visit Saudi", url: "https://visa.visitsaudi.com/" }
         - { label: 通貨, src: "サウジ・リヤルと支払い方法 · Visit Saudi", url: "https://www.visitsaudi.com/ja/stories/currencies-and-payments" }
         - { label: 礼拝とハラール, src: "サウジアラビアの宗教 · Visit Saudi", url: "https://www.visitsaudi.com/ja/stories/religion-in-saudi-a-guide-to-islam" }
         - { label: マナー, src: "法律とマナー · Visit Saudi", url: "https://www.visitsaudi.com/ja/about-saudi" }
+      tips:
+        - 公共の場では肌の露出を控えた服装を心がけます。
+        - 礼拝の時間には、一部の店が短時間閉まることがあります。
+        - サウジコーヒーとデーツはおもてなしの象徴です。カップは右手で受け取り、十分なときは軽く振って知らせます。
+        - 人を撮影するときは、特に女性や家族連れには必ず許可を取ります。
+        - 週末は金曜日と土曜日です。
+      help:
+        - { label: 統一緊急番号, value: "911", note: "リヤド、マッカ、東部州" }
+        - { label: 警察, value: "999" }
+        - { label: 救急, value: "997" }
+        - { label: 旅行者サポート, value: "Visit Saudi", note: "公式の旅行者サポート", url: "https://help.visitsaudi.com/" }
