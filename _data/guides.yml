@@ -1,0 +1,112 @@
+# دليل الزائر — نصوص قسم الصفحة الرئيسية وصفحتي الدليل بثلاث لغات
+# - order: ترتيب البطاقتين
+# - soon: عناوين بطاقات «قريبًا» (تختفي تلقائيًا عند نشر أول مقال بوسم guide)
+# - links: معلومات سريعة — روابط رسمية فقط. src_lang: لغة الصفحة الرسمية إن اختلفت عن لغة الموقع
+# لربط مقال بالدليل: أضف في رأس المقال (بالثلاث لغات) السطر  guide: japan  أو  guide: saudi
+
+ui:
+  ar:
+    section_title: دليل الزائر
+    section_sub: خلاصة تجاربنا في السفر بين السعودية واليابان، مع روابط رسمية وما يحتاجه الزائر قبل رحلته.
+    open: افتح الدليل ←
+    quick_title: معلومات سريعة
+    quick_sub: روابط من الجهات الرسمية فقط، فراجعها قبل السفر لأن الأنظمة قد تتغير.
+    articles_title: مقالات الدليل
+    soon: قريبًا
+    soon_text: مقال جديد في الطريق.
+    other: الدليل الآخر
+    back: كل الأدلة
+    crumb_home: الرئيسية
+  en:
+    section_title: Visitor Guides
+    section_sub: The essence of our travels between Saudi Arabia and Japan, with official links and what visitors need before their trip.
+    open: Open the guide →
+    quick_title: Quick facts
+    quick_sub: Official sources only. Rules can change, so check them before you travel.
+    articles_title: Guide articles
+    soon: Coming soon
+    soon_text: A new article is on its way.
+    other: The other guide
+    back: All guides
+    crumb_home: Home
+  ja:
+    section_title: 旅行ガイド
+    section_sub: サウジアラビアと日本を旅した私たちの経験をもとに、公式リンクと旅の前に役立つ情報をまとめました。
+    open: ガイドを見る →
+    quick_title: 基本情報
+    quick_sub: 公式機関のリンクのみを掲載しています。制度は変更されることがあるため、渡航前に必ずご確認ください。
+    articles_title: ガイド記事
+    soon: 近日公開
+    soon_text: 新しい記事を準備中です。
+    other: もう一つのガイド
+    back: ガイド一覧
+    crumb_home: ホーム
+
+list:
+  - key: japan
+    flag: 🇯🇵
+    code: JP
+    ar:
+      title: دليل زيارة اليابان
+      card: خلاصة تجربة سفرنا إلى اليابان، من المدن الكبرى إلى القرى التراثية، مع نصائح عملية للزائر العربي.
+      intro: خلاصة تجربة سفرنا إلى اليابان، من المدن الكبرى إلى القرى التراثية، مع نصائح عملية للزائر العربي. تجد هنا الروابط الرسمية التي تحتاجها قبل السفر، ومقالات من رحلاتنا تُضاف تباعًا.
+      soon: [المدن الكبرى, القرى التراثية, نصائح عملية للزائر العربي]
+      links:
+        - { label: التأشيرة, src: "JAPAN eVISA · وزارة الخارجية اليابانية", url: "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html", src_lang: EN }
+        - { label: العملة, src: "الين الياباني · هيئة السياحة اليابانية JNTO", url: "https://www.japan.travel/en/plan/currency/", src_lang: EN }
+        - { label: الصلاة والحلال, src: "دليل المسافر المسلم · JNTO", url: "https://www.japan.travel/ar/guide/muslim-travelers/" }
+        - { label: الآداب العامة, src: "آداب السلوك في اليابان · JNTO", url: "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/", src_lang: EN }
+    en:
+      title: Visiting Japan
+      card: The essence of our travels across Japan, from major cities to heritage villages, with practical tips for Arab visitors.
+      intro: The essence of our travels across Japan, from major cities to heritage villages, with practical tips for Arab visitors. Here you will find the official links you need before you travel, with articles from our trips added over time.
+      soon: [Major cities, Heritage villages, Practical tips for Arab visitors]
+      links:
+        - { label: Visa, src: "JAPAN eVISA · Ministry of Foreign Affairs of Japan", url: "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html" }
+        - { label: Currency, src: "Japanese yen · Japan National Tourism Organization", url: "https://www.japan.travel/en/plan/currency/" }
+        - { label: Prayer & halal, src: "Muslim travelers · JNTO", url: "https://www.japan.travel/en/plan/muslim-travelers/" }
+        - { label: Etiquette, src: "Japanese manners & etiquette · JNTO", url: "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/" }
+    ja:
+      title: 日本を訪れる
+      card: 大都市から歴史ある町並みまで、私たちの日本旅行の経験をもとに、アラブからの旅行者に役立つ情報をお届けします。
+      intro: 大都市から歴史ある町並みまで、私たちの日本旅行の経験をもとに、アラブからの旅行者に役立つ情報をお届けします。渡航前に必要な公式リンクと、旅の記事を順次掲載していきます。
+      soon: [大都市, 歴史ある町並み, アラブからの旅行者向けの実用情報]
+      links:
+        - { label: ビザ, src: "査証（ビザ）· 外務省", url: "https://www.mofa.go.jp/mofaj/toko/visa/index.html" }
+        - { label: 通貨, src: "日本円 · 日本政府観光局（JNTO）", url: "https://www.japan.travel/en/plan/currency/", src_lang: EN }
+        - { label: 礼拝とハラール, src: "ムスリム旅行者向け情報 · JNTO", url: "https://www.japan.travel/en/plan/muslim-travelers/", src_lang: EN }
+        - { label: マナー, src: "日本のマナーとエチケット · JNTO", url: "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/", src_lang: EN }
+
+  - key: saudi
+    flag: 🇸🇦
+    code: SA
+    ar:
+      title: دليل زيارة السعودية
+      card: جولة بعدسة مصور سعودي هاوٍ بين التراث والطبيعة والمدن، مع ما يحتاجه الزائر لتجربة الضيافة السعودية.
+      intro: جولة بعدسة مصور سعودي هاوٍ بين التراث والطبيعة والمدن، مع ما يحتاجه الزائر لتجربة الضيافة السعودية. تجد هنا الروابط الرسمية التي تحتاجها قبل الزيارة، ومقالات وصور تُضاف تباعًا.
+      soon: [التراث, الطبيعة والمدن, الضيافة السعودية]
+      links:
+        - { label: التأشيرة, src: "منصة التأشيرة السياحية · Visit Saudi", url: "https://visa.visitsaudi.com/" }
+        - { label: العملة, src: "الريال السعودي وطرق الدفع · Visit Saudi", url: "https://www.visitsaudi.com/ar/stories/currencies-and-payments" }
+        - { label: الصلاة والحلال, src: "الدين والصلاة في السعودية · Visit Saudi", url: "https://www.visitsaudi.com/ar/stories/religion-in-saudi-a-guide-to-islam" }
+        - { label: الآداب العامة, src: "الأنظمة والآداب · Visit Saudi", url: "https://www.visitsaudi.com/ar/about-saudi" }
+    en:
+      title: Visiting Saudi Arabia
+      card: A journey through heritage, nature and cities through the lens of a Saudi amateur photographer, with essentials for experiencing Saudi hospitality.
+      intro: A journey through heritage, nature and cities through the lens of a Saudi amateur photographer, with essentials for experiencing Saudi hospitality. Here you will find the official links you need before your visit, with articles and photos added over time.
+      soon: [Heritage, Nature & cities, Saudi hospitality]
+      links:
+        - { label: Visa, src: "Tourist eVisa portal · Visit Saudi", url: "https://visa.visitsaudi.com/" }
+        - { label: Currency, src: "Saudi riyal & payments · Visit Saudi", url: "https://www.visitsaudi.com/en/stories/currencies-and-payments" }
+        - { label: Prayer & halal, src: "Religion in Saudi: a guide to Islam · Visit Saudi", url: "https://www.visitsaudi.com/en/stories/religion-in-saudi-a-guide-to-islam" }
+        - { label: Etiquette, src: "Laws & etiquette · Visit Saudi", url: "https://www.visitsaudi.com/en/about-saudi" }
+    ja:
+      title: サウジアラビアを訪れる
+      card: サウジアラビア人アマチュア写真家のレンズを通して、歴史遺産や自然、街の魅力と、サウジのおもてなしを体験するための情報をご紹介します。
+      intro: サウジアラビア人アマチュア写真家のレンズを通して、歴史遺産や自然、街の魅力と、サウジのおもてなしを体験するための情報をご紹介します。訪問前に必要な公式リンクと、記事や写真を順次掲載していきます。
+      soon: [歴史遺産, 自然と街, サウジのおもてなし]
+      links:
+        - { label: ビザ, src: "観光eVisa · Visit Saudi", url: "https://visa.visitsaudi.com/" }
+        - { label: 通貨, src: "サウジ・リヤルと支払い方法 · Visit Saudi", url: "https://www.visitsaudi.com/ja/stories/currencies-and-payments" }
+        - { label: 礼拝とハラール, src: "サウジアラビアの宗教 · Visit Saudi", url: "https://www.visitsaudi.com/ja/stories/religion-in-saudi-a-guide-to-islam" }
+        - { label: マナー, src: "法律とマナー · Visit Saudi", url: "https://www.visitsaudi.com/ja/about-saudi" }
