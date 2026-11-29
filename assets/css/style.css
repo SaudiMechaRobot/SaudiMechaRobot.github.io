@@ -639,3 +639,15 @@ html,body{overflow-x:clip}
 .guide-next{margin-top:28px;max-width:520px}
 @media (max-width:900px){.guides{grid-template-columns:1fr}.gq{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.guide-card{padding:18px}.guide-card .gflag{font-size:36px}.gq a{padding:12px}.post.soon{padding:14px 16px}.post.soon p{display:none}}
+.guide-two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
+.gtips{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.gtips li{position:relative;padding:10px 14px;padding-inline-start:30px;background:var(--panel);border:1px solid var(--line);font-size:15px;line-height:1.6}
+.gtips li::before{content:"";position:absolute;top:18px;inset-inline-start:12px;width:8px;height:8px;background:var(--hazard)}
+.ghelp{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ghelp a,.ghelp div{display:flex;flex-direction:column;gap:2px;height:100%;padding:12px 14px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-inline-start:3px solid var(--alert)}
+.ghelp a:hover{border-color:var(--hazard)}
+.gh-label{font-size:14px;color:var(--muted)}
+.ghelp b{font-family:var(--f-mono);font-size:20px;color:var(--ink);text-align:start}
+.ghelp small{color:var(--muted);font-size:12.5px;line-height:1.5}
+@media (max-width:900px){.guide-two{grid-template-columns:1fr}}
+@media (min-width:901px){.gq{grid-template-columns:repeat(3,1fr)}}
