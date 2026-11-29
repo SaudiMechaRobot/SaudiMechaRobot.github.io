@@ -606,3 +606,36 @@ html,body{overflow-x:clip}
 @media (min-width:760px){.cx-list--compact .cx-item.is-wide{grid-template-columns:230px 1fr}.cx-list--compact .cx-item.is-wide .cx-photo{width:auto}}
 .cx-photo img.is-protected{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .cx-body .pr-desc a,.cx-row-desc a{color:var(--hazard);text-decoration:underline;text-underline-offset:3px}
+
+/* visitor guide (home cards + guide pages) */
+.guides{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.guide-card{display:flex;flex-direction:column;gap:10px;padding:22px;text-decoration:none;color:var(--ink);position:relative;min-width:0}
+.guide-card::before{content:"";position:absolute;top:-1px;inset-inline-start:-1px;width:48px;height:4px;background:var(--hazard)}
+.guide-card .tag{color:var(--beam)}
+.guide-card .gflag{font-size:44px;line-height:1}
+.guide-card h3{font-size:22px}
+.guide-card p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.guide-card:hover,.guide-card:focus-visible{border-color:var(--hazard)}
+.guide-card:hover h3{color:var(--hazard)}
+.guide-card.is-small{gap:6px;padding:16px 18px}
+.guide-card.is-small h3{font-size:19px}
+.guide-page .head h1 .gflag{font-size:.9em}
+.crumbs{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--hazard)}
+.guide-h{font-size:clamp(22px,3vw,28px);margin:0 0 6px}
+.guide-note{margin:0 0 16px;color:var(--muted);font-size:14px}
+.gq{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gq a{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;position:relative;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-inline-start:3px solid var(--beam)}
+.gq a:hover{border-color:var(--hazard)}
+.gq b{font-size:16px;padding-inline-end:18px}
+.gq small{color:var(--muted);font-size:13px;line-height:1.5}
+.gq-lang{font-style:normal;font-family:var(--f-mono);font-size:11px;padding:0 4px;border:1px solid var(--line);color:var(--beam)}
+.gq-go{position:absolute;top:12px;inset-inline-end:12px;color:var(--hazard);font-size:14px}
+.guide-articles{padding-top:0}
+.post.soon{border-style:dashed;background:transparent}
+.post.soon::before{background:var(--line)}
+.soon-badge{color:var(--hazard)}
+.guide-next{margin-top:28px;max-width:520px}
+@media (max-width:900px){.guides{grid-template-columns:1fr}.gq{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.guide-card{padding:18px}.guide-card .gflag{font-size:36px}.gq a{padding:12px}.post.soon{padding:14px 16px}.post.soon p{display:none}}
