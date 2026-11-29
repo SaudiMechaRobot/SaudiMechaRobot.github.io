@@ -38,7 +38,6 @@ layout: null
 - [Blog (English)]({{ '/en/blog/' | absolute_url }}): the same articles in English
 - [Blog (Japanese)]({{ '/ja/blog/' | absolute_url }}): the same articles in Japanese
 - [Connections & Press]({{ '/en/press/' | absolute_url }}): media features and Saudi–Japanese cultural exchange (also in [Arabic]({{ '/press/' | absolute_url }}) and [Japanese]({{ '/ja/press/' | absolute_url }}))
-- [Visitor guides]({{ '/en/guide/japan/' | absolute_url }}): Visiting Japan and [Visiting Saudi Arabia]({{ '/en/guide/saudi/' | absolute_url }}), travel guides from the club's own trips with official links (also in [Arabic]({{ '/guide/japan/' | absolute_url }}) and [Japanese]({{ '/ja/guide/japan/' | absolute_url }}))
 
 ## Blog posts
 {% for post in site.posts %}- [{{ post.title }}]({{ post.url | absolute_url }}) [{{ post.lang }}]: {{ post.description }}
