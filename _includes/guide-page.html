@@ -1,0 +1,43 @@
+{%- comment -%}
+  صفحة دليل الزائر. الاستخدام في رأس الصفحة: guide: japan (أو saudi)
+  المقالات: أي مقال في المدونة بنفس اللغة وفيه guide: japan يظهر هنا تلقائيًا، وإلا تظهر بطاقات «قريبًا».
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- assign gui = site.data.guides.ui[L] -%}
+{%- assign g = site.data.guides.list | where: "key", page.guide | first -%}
+{%- assign gt = g[L] -%}
+{%- assign gposts = site.posts | where: "lang", L | where: "guide", page.guide -%}
+<main class="guide-page">
+<section><div class="wrap">
+  <nav class="crumbs" aria-label="breadcrumb"><a href="{{ t.home_url | relative_url }}">{{ gui.crumb_home }}</a><span aria-hidden="true">/</span><a href="{{ t.home_url | append: '#guide' | relative_url }}">{{ gui.section_title }}</a></nav>
+  <div class="head"><div><span class="tag plate">VISITOR GUIDE · {{ g.code }}</span><h1><span class="gflag" aria-hidden="true">{{ g.flag }}</span> {{ gt.title }}</h1><p>{{ gt.intro }}</p></div></div>
+
+  <h2 class="guide-h">{{ gui.quick_title }}</h2>
+  <p class="guide-note">{{ gui.quick_sub }}</p>
+  <ul class="gq">
+    {%- for k in gt.links %}
+    <li><a href="{{ k.url }}" target="_blank" rel="noopener"><b>{{ k.label }}</b><small dir="auto">{{ k.src }}{% if k.src_lang %} <i class="gq-lang">{{ k.src_lang }}</i>{% endif %}</small><span class="gq-go" aria-hidden="true">↗</span></a></li>
+    {%- endfor %}
+  </ul>
+</div></section>
+
+<section class="guide-articles"><div class="wrap">
+  <h2 class="guide-h">{{ gui.articles_title }}</h2>
+  <div class="posts">
+    {%- if gposts.size > 0 %}
+      {%- for post in gposts %}{% include post-card.html post=post %}{% endfor %}
+    {%- else %}
+      {%- for s in gt.soon %}
+      <article class="post soon"><div class="meta"><span class="tag soon-badge">{{ gui.soon }}</span></div><h3>{{ s }}</h3><p>{{ gui.soon_text }}</p></article>
+      {%- endfor %}
+    {%- endif %}
+  </div>
+
+  {%- assign other = site.data.guides.list | where_exp: "x", "x.key != page.guide" | first %}
+  {%- if other %}{% assign ot = other[L] %}
+  <div class="guide-next">
+    <a class="panel guide-card is-small" href="{{ t.home_url | append: 'guide/' | append: other.key | append: '/' | relative_url }}"><span class="tag">{{ gui.other }}</span><h3><span aria-hidden="true">{{ other.flag }}</span> {{ ot.title }}</h3><span class="more">{{ gui.open }}</span></a>
+  </div>
+  {%- endif %}
+</div></section>
+</main>
