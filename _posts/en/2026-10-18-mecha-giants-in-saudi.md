@@ -7,6 +7,7 @@ category: STORY
 cover: /assets/images/blog/mecha-giants-cover.webp
 image: /assets/images/blog/mecha-giants-cover.jpg
 last_modified_at: 2026-11-19T02:45:00+03:00
+authors: [_authors/thamer.md]
 ---
 2022 and 2023 were packed years: some of the world's most iconic **mecha** came to **Saudi Arabia**: **Grendizer**, **Gundam**, **Zaku** and **Evangelion**. This trio brought us together as friends, and that is where the idea of our club began.
 

@@ -4,6 +4,7 @@ title: "دليل المبتدئ: أول موديل Gunpla تركّبه"
 description: وش الفرق بين مقاييس Gunpla، ومن وين تبدأ، والأدوات الأساسية اللي تحتاجها لأول موديل.
 category: GUIDE
 cover:
+authors: [_authors/thamer.md]
 ---
 إذا هذي أول مرة تفكر تركّب Gunpla، هذا الدليل يختصر عليك البداية.
 

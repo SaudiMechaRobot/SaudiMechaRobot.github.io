@@ -4,6 +4,7 @@ title: "初心者ガイド：はじめてのガンプラ製作"
 description: ガンプラのグレードの違い、最初の一体の選び方、そして必要な基本の道具を紹介します。
 category: GUIDE
 cover:
+authors: [_authors/thamer.md]
 ---
 はじめてガンプラを作る方のために、最初の一歩をわかりやすくまとめました。
 

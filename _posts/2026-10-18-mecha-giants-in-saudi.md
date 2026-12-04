@@ -7,6 +7,7 @@ category: STORY
 cover: /assets/images/blog/mecha-giants-cover.webp
 image: /assets/images/blog/mecha-giants-cover.jpg
 last_modified_at: 2026-11-19T02:45:00+03:00
+authors: [_authors/thamer.md]
 ---
 كان عاما 2022 و2023 حافلين بزيارة أقوى روبوتات **الميكا** في العالم للسعودية: **جريندايزر** و**جاندام** و**زاكو** و**إيفانجيليون**. هذا الثلاثي هو اللي جمعنا كأصدقاء، ومنه بدأت فكرة النادي.
 

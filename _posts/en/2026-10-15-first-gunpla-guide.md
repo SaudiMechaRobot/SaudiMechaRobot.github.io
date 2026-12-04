@@ -4,6 +4,7 @@ title: "Beginner's guide: building your first Gunpla kit"
 description: The difference between Gunpla grades, where to start, and the basic tools you need for your first kit.
 category: GUIDE
 cover:
+authors: [_authors/thamer.md]
 ---
 If this is your first time building Gunpla, this guide gets you started quickly.
 

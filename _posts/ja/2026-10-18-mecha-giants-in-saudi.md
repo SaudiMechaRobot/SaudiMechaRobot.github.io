@@ -7,6 +7,7 @@ category: STORY
 cover: /assets/images/blog/mecha-giants-cover.webp
 image: /assets/images/blog/mecha-giants-cover.jpg
 last_modified_at: 2026-11-19T02:45:00+03:00
+authors: [_authors/thamer.md]
 ---
 2022年から2023年にかけての2年間は、私たちにとって忘れられない時間になりました。**グレンダイザー**、**ガンダム**と**ザク**、そして**エヴァンゲリオン**。世界中で愛される**メカ**たちが、次々と**サウジアラビア**にやって来たのです。これらの巨大な立像との出会いが私たちを仲間として結びつけ、そこから**サウジ・メカ・ロボット**が生まれました。
 

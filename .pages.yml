@@ -14,6 +14,21 @@ content:
       - { name: title, label: العنوان, type: string, required: true }
       - { name: ref, label: "مفتاح الربط بالترجمة (نفس الكلمة في المقال الإنجليزي، مثل: first-gunpla-guide)", type: string }
       - { name: date, label: التاريخ, type: date, required: true }
+      - name: authors
+        label: "الكاتب/الكتّاب (اختر من قائمة الكتّاب — يمكن أكثر من كاتب)"
+        type: reference
+        options: { collection: authors, multiple: true, search: "name,role", label: "{fields.name} — {fields.role}" }
+      - name: guest_authors
+        label: "كاتب ضيف لمرة واحدة بدون ملف (اختياري)"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{name} — {role}" } }
+        fields:
+          - { name: name, label: "Name (English)", type: string, required: true }
+          - { name: role, label: Role, type: select, options: { values: ['Founder · Saudi Mecha Robot', 'Co-Founder · Saudi Mecha Robot', 'Core Team · Saudi Mecha Robot', 'Guest Contributor', 'Guest Author'] } }
+          - { name: photo, label: "Photo (optional)", type: image }
+          - { name: bio, label: "Short bio (optional)", type: text }
+          - { name: link, label: "Profile link (optional)", type: string }
+      - { name: hide_author_box, label: "إخفاء قسم About the Author في نهاية المقال", type: boolean }
       - { name: description, label: وصف قصير (يظهر في Google), type: text }
       - name: category
         label: التصنيف
@@ -34,6 +49,21 @@ content:
       - { name: title, label: Title, type: string, required: true }
       - { name: ref, label: "Translation key (same as the Arabic post)", type: string }
       - { name: date, label: Date, type: date, required: true }
+      - name: authors
+        label: "Author(s) — pick from the Authors list (multiple allowed)"
+        type: reference
+        options: { collection: authors, multiple: true, search: "name,role", label: "{fields.name} — {fields.role}" }
+      - name: guest_authors
+        label: "One-off guest author without a profile (optional)"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{name} — {role}" } }
+        fields:
+          - { name: name, label: "Name (English)", type: string, required: true }
+          - { name: role, label: Role, type: select, options: { values: ['Founder · Saudi Mecha Robot', 'Co-Founder · Saudi Mecha Robot', 'Core Team · Saudi Mecha Robot', 'Guest Contributor', 'Guest Author'] } }
+          - { name: photo, label: "Photo (optional)", type: image }
+          - { name: bio, label: "Short bio (optional)", type: text }
+          - { name: link, label: "Profile link (optional)", type: string }
+      - { name: hide_author_box, label: "Hide the About the Author section at the end", type: boolean }
       - { name: description, label: Short description (shown in Google), type: text }
       - name: category
         label: Category
@@ -54,6 +84,21 @@ content:
       - { name: title, label: Title, type: string, required: true }
       - { name: ref, label: "Translation key (same as the Arabic post)", type: string }
       - { name: date, label: Date, type: date, required: true }
+      - name: authors
+        label: "Author(s) — pick from the Authors list (multiple allowed)"
+        type: reference
+        options: { collection: authors, multiple: true, search: "name,role", label: "{fields.name} — {fields.role}" }
+      - name: guest_authors
+        label: "One-off guest author without a profile (optional)"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{name} — {role}" } }
+        fields:
+          - { name: name, label: "Name (English)", type: string, required: true }
+          - { name: role, label: Role, type: select, options: { values: ['Founder · Saudi Mecha Robot', 'Co-Founder · Saudi Mecha Robot', 'Core Team · Saudi Mecha Robot', 'Guest Contributor', 'Guest Author'] } }
+          - { name: photo, label: "Photo (optional)", type: image }
+          - { name: bio, label: "Short bio (optional)", type: text }
+          - { name: link, label: "Profile link (optional)", type: string }
+      - { name: hide_author_box, label: "Hide the About the Author section at the end", type: boolean }
       - { name: description, label: Short description (shown in Google), type: text }
       - name: category
         label: Category
@@ -63,6 +108,21 @@ content:
       - { name: cover, label: Cover image, type: image }
       - { name: guide, label: "Visitor guide (optional): japan or saudi", type: select, options: { values: [japan, saudi] } }
       - { name: body, label: Content, type: rich-text }
+
+  - name: authors
+    label: الكتّاب (Authors)
+    type: collection
+    path: _authors
+    filename: "{primary}.md"
+    view: { primary: name, sort: name, fields: [name, role] }
+    fields:
+      - { name: name, label: "اسم الكاتب (بالإنجليزي فقط — يظهر كما هو في كل اللغات)", type: string, required: true }
+      - { name: role, label: "الدور (بالإنجليزي)", type: select, required: true, options: { values: ['Founder · Saudi Mecha Robot', 'Co-Founder · Saudi Mecha Robot', 'Core Team · Saudi Mecha Robot', 'Guest Contributor', 'Guest Author'] } }
+      - { name: photo, label: صورة شخصية (اختياري), type: image }
+      - { name: bio, label: "نبذة قصيرة بالإنجليزي (اختياري — تظهر في About the Author)", type: text }
+      - { name: bio_ar, label: "نبذة قصيرة بالعربي (اختياري — للمقالات العربية)", type: text }
+      - { name: bio_ja, label: "نبذة قصيرة بالياباني (اختياري — للمقالات اليابانية)", type: text }
+      - { name: link, label: "رابط حساب الكاتب (اختياري)", type: string }
 
   - name: achievements
     label: الإنجازات والفعاليات

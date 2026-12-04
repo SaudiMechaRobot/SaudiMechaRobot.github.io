@@ -160,6 +160,8 @@ ar:
   suggest_link: عرض بالعربية
   alt_lang: en
   other_langs: 'اقرأ هذا المقال بلغة أخرى:'
+  author_about: عن الكاتب
+  author_about_pl: عن الكتّاب
   about_lead: Saudi Mecha Robot — نادٍ سعودي للمجسمات والنماذج التركيبية
   about_paras:
   - تأسس Saudi Mecha Robot في الرياض عام 2024، وهو نادي هواة مسجّل رسميًا، يُعنى بالنماذج التركيبية والمجسمات، ويركّز على الخيال العلمي والتصميم الميكانيكي كما يظهر في الأنمي وألعاب الفيديو والأفلام، من Gundam وGrendizer إلى Macross وEvangelion وArmored Core، مع تقدير كل أنواع النماذج الأخرى، من العسكرية والطائرات إلى السيارات والدايوراما.
@@ -332,6 +334,8 @@ en:
   suggest_link: View in English
   alt_lang: ar
   other_langs: 'Read this article in:'
+  author_about: About the Author
+  author_about_pl: About the Authors
   about_paras:
   - "Saudi Mecha Robot is an officially registered cultural club for scale models and figures, founded in Riyadh in 2024. Our heart lies in the sci-fi and mechanical design of anime, video games and film, from Gundam and Grendizer to Macross, Evangelion and Armored Core, yet we embrace every corner of the craft, from military and aviation to automotive models and dioramas."
   - "As a cultural bridge between Saudi Arabia, Japan and the world, the club has carried its passion far beyond Riyadh. It has appeared on Japanese television and in Japanese magazines, built lasting friendships with modellers and creators in Japan and around the world, and hosted professional modellers and competition judges for specialised workshops, sharing Saudi culture at every step."
@@ -500,6 +504,8 @@ ja:
   suggest_text: このサイトは日本語でもご覧いただけます
   suggest_link: 日本語で見る
   other_langs: この記事を他の言語で読む：
+  author_about: 著者について
+  author_about_pl: 著者について
   about_paras:
   - Saudi Mecha Robot（サウジ・メカ・ロボット）は、2024年にリヤドで設立されたスケールモデル＆フィギュアクラブです。サウジアラビアで正式に登録されたホビークラブとして活動しています。
   - アニメ・ゲーム・映画に登場するSFやメカニカルデザインを中心に、ガンダムやグレンダイザーからマクロス、エヴァンゲリオン、アーマード・コアまで幅広く楽しんでいます。もちろん、ミリタリー、航空機、カーモデル、ジオラマなど、どんなジャンルの模型も大歓迎です。

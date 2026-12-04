@@ -1,0 +1,47 @@
+{%- comment -%}
+  كتّاب المقال — include post-authors.html mode="byline|box"
+  المصادر: page.authors (مراجع لملفات _authors من Pages CMS، أو slug مثل thamer)
+           page.guest_authors (كاتب ضيف بدون ملف: name, role, photo, bio, link)
+  الاسم والدور يظهران بالإنجليزي دائماً. السيرة بلغة المقال إن وجدت، وإلا الإنجليزية.
+  لا يُضاف أي كاتب تلقائياً: إذا لم يُحدَّد كاتب لا يظهر شيء.
+{%- endcomment -%}
+{%- assign L = page.lang | default: "ar" -%}
+{%- assign list = "" | split: "" -%}
+{%- for r in page.authors -%}
+  {%- assign a = site.authors | where: "relative_path", r | first -%}
+  {%- unless a -%}{%- assign a = site.authors | where: "slug", r | first -%}{%- endunless -%}
+  {%- if a and a.name -%}{%- assign list = list | push: a -%}{%- endif -%}
+{%- endfor -%}
+{%- for g in page.guest_authors -%}{%- if g.name -%}{%- assign list = list | push: g -%}{%- endif -%}{%- endfor -%}
+{%- if list.size > 0 -%}
+{%- if include.mode == "box" -%}
+  {%- assign bk = "bio_" | append: L -%}
+  {%- assign with_bio = "" | split: "" -%}
+  {%- for a in list -%}{%- assign b = a[bk] | default: a.bio | strip -%}{%- if b != "" -%}{%- assign with_bio = with_bio | push: a -%}{%- endif -%}{%- endfor -%}
+  {%- if with_bio.size > 0 and page.hide_author_box != true %}
+<section class="author-box" aria-labelledby="author-box-h">
+  <h2 id="author-box-h" class="tag">{% if with_bio.size > 1 %}{{ t.author_about_pl }}{% else %}{{ t.author_about }}{% endif %}</h2>
+  {%- for a in with_bio %}
+  {%- assign own = a[bk] | strip -%}{%- if L == "en" -%}{%- assign own = a.bio | strip -%}{%- endif -%}
+  <div class="ab">
+    {%- if a.photo and a.photo != "" %}<img class="ab-ph" src="{{ a.photo | relative_url }}" alt="{{ a.name | escape }}" width="72" height="72" loading="lazy">{% endif %}
+    <div class="ab-t">
+      <p class="ab-n" lang="en" dir="ltr">{% if a.link and a.link != "" %}<a class="by-l" href="{{ a.link }}" target="_blank" rel="noopener">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</p>
+      {%- if a.role and a.role != "" %}<p class="ab-r" lang="en" dir="ltr">{{ a.role }}</p>{% endif %}
+      {%- if own != "" %}<p class="ab-b">{{ own }}</p>{% else %}<p class="ab-b" lang="en" dir="ltr">{{ a.bio }}</p>{% endif %}
+    </div>
+  </div>
+  {%- endfor %}
+</section>
+  {%- endif -%}
+{%- else %}
+<div class="byline">
+  {%- for a in list %}
+  <span class="by">
+    {%- if a.photo and a.photo != "" %}<img class="by-ph" src="{{ a.photo | relative_url }}" alt="" width="40" height="40">{% endif %}
+    <span class="by-t"><span class="by-n" lang="en" dir="ltr">{% if a.link and a.link != "" %}<a class="by-l" href="{{ a.link }}" target="_blank" rel="noopener">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</span>{% if a.role and a.role != "" %}<span class="by-r" lang="en" dir="ltr">{{ a.role }}</span>{% endif %}</span>
+  </span>
+  {%- endfor %}
+</div>
+{%- endif -%}
+{%- endif -%}

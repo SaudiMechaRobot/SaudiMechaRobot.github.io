@@ -8,6 +8,7 @@ cover: /assets/images/blog/anime-expo-2019-cover.webp
 image: /assets/images/blog/anime-expo-2019-cover.jpg
 schema: {"@context": "https://schema.org", "@type": "Event", "name": "أنمي إكسبو الرياض 2019 (SAUDI ANIME EXPO 2019)", "alternateName": "SAUDI ANIME EXPO 2019", "startDate": "2019-11-14", "endDate": "2019-11-16", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Riyadh Front Expo Land", "address": {"@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA"}}, "organizer": {"@type": "Organization", "name": "General Entertainment Authority", "url": "https://www.gea.gov.sa"}, "performer": [{"@type": "Person", "name": "Isao Sasaki"}, {"@type": "Person", "name": "Ichiro Mizuki"}, {"@type": "Person", "name": "Sami Clark"}], "image": "https://saudimecharobot.com/assets/images/blog/anime-expo-2019-cover.jpg", "inLanguage": "ar"}
 last_modified_at: 2026-11-19T02:45:00+03:00
+authors: [_authors/thamer.md]
 ---
 في نوفمبر 2019، وضمن **موسم الرياض**، أقيم أول معرض أنمي رسمي حكومي في المملكة تحت اسم **SAUDI ANIME EXPO 2019**. استمر ثلاثة أيام (14–16 نوفمبر) في **Riyadh Front Expo Land Hall 3/4**، واستقطب حوالي [**37,800 زائر**](https://animeanime.jp/article/2019/11/20/49822.html){:target="_blank" rel="noopener"}.
 

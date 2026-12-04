@@ -38,6 +38,9 @@ collections:
     output: false
   gallery:
     output: false
+  # كتّاب المدونة — ملف لكل كاتب، يُعدّل من Pages CMS (الكتّاب)
+  authors:
+    output: false
 
 defaults:
   - scope: { path: "" }
