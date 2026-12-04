@@ -1,5 +1,5 @@
 ---
-name: "Thamer Al-Hassan"
+name: "Thamer"
 role: "Founder · Saudi Mecha Robot"
 photo: /assets/images/team/club-leader.webp
 link: https://linktr.ee/Gundam_Saudi
