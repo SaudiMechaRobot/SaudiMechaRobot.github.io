@@ -330,7 +330,9 @@ html,body{overflow-x:clip}
 .nav ul a.lang{border-color:var(--line);color:var(--muted);padding:4px 8px;font-family:var(--f-body)}
 .nav ul a.lang:hover{color:var(--hazard);border-color:var(--hazard)}
 .nav ul a.lang.current{background:var(--hazard);border-color:var(--hazard);color:var(--on-hazard);font-weight:700}
-.translations{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted)}
+.translations{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--hazard);font-weight:700}
+.translations a.lang{color:var(--hazard);border:2px solid var(--hazard);padding:6px 14px;font-weight:700;border-radius:2px;transition:background .2s,color .2s}
+.translations a.lang:hover,.translations a.lang:focus-visible{background:var(--hazard);color:var(--on-hazard)}
 /* Japanese typography */
 :root:lang(ja){--f-display:"Noto Sans JP","Alexandria",system-ui,sans-serif;--f-body:"Noto Sans JP","IBM Plex Sans Arabic",system-ui,sans-serif}
 :root:lang(ja) p,:root:lang(ja) li,:root:lang(ja) dd,:root:lang(ja) summary,:root:lang(ja) .press a span{text-wrap:pretty}
