@@ -2,10 +2,13 @@
 ref: freedom-gundam-shanghai
 title: "من شاشة الأنمي إلى الواقع: زيارتي لتمثال Freedom Gundam ومتجر Gundam Base في شنغهاي"
 seo_title: "تمثال Freedom Gundam ومتجر Gundam Base في شنغهاي | Saudi Mecha Robot"
-description: تجربة شخصية في زيارة تمثال Freedom Gundam بارتفاع 18 مترًا أمام مجمع LaLaport Jinqiao في شنغهاي، ومتجر The Gundam Base Shanghai في المجمع نفسه.
+description: تجربة شخصية في زيارة تمثال جاندام Freedom Gundam بارتفاع 18 مترًا أمام مجمع LaLaport Jinqiao في شنغهاي، ومتجر The Gundam Base Shanghai لمجسمات Gunpla.
 category: STORY
+share_cta: "إذا استمتعت بهذه الرحلة إلى تمثال Freedom Gundam في شنغهاي، شاركها مع أصدقائك من محبّي جاندام"
 cover: /assets/images/blog/shanghai-freedom-gundam-cover.webp
 image: /assets/images/blog/shanghai-freedom-gundam-cover.jpg
+last_modified_at: 2026-12-06T20:10:00+03:00
+author: { type: Person, name: "Snowy", url: "https://www.instagram.com/snowish.wings" }
 authors: [_authors/snowy.md]
 ---
 لطالما كنت من محبّي سلسلة **جاندام** (**Gundam**) التي أصبحت مع مرور السنوات واحدة من أشهر سلاسل **الأنمي** التي تدور حول الروبوتات العملاقة، لكن ما يميز **جاندام** بالنسبة لي هو أن قصصه تتناول أيضًا موضوعات إنسانية مثل الحرب والسلام والمسؤولية والصداقة، لذلك عندما علمت بوجود تمثال بالحجم الحقيقي لروبوت **Freedom Gundam** في مدينة **شنغهاي** الصينية، قررت أن أخصص جزءًا من رحلتي لزيارته وتصويره.
