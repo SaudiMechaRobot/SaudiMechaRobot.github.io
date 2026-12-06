@@ -10,9 +10,16 @@ layout: default
     {%- if page.description %}<p style="color:var(--muted);font-size:18px;max-width:60ch">{{ page.description }}</p>{% endif %}
     {%- if alts.size > 1 %}<p class="translations">{{ t.other_langs }} {% for a in alts %}{% assign al = a.lang | default: "ar" %}{% if al != L %}<a class="lang" href="{{ a.url | relative_url }}" hreflang="{{ al }}" lang="{{ al }}">{{ site.data.i18n[al].lang_name }}</a> {% endif %}{% endfor %}</p>{% endif %}
   </header>
-  {%- if page.cover and page.cover != "" %}<img src="{{ page.cover | relative_url }}" alt="{{ page.title }}" style="margin-bottom:28px;border:1px solid var(--line)">{% endif %}
+  {%- if page.cover and page.cover != "" %}<img src="{{ page.cover | relative_url }}" alt="{{ page.title }}" class="is-protected" draggable="false" style="margin-bottom:28px;border:1px solid var(--line)">{% endif %}
   <div class="prose">{{ content }}</div>
   {%- include post-authors.html mode="box" %}
   {% include share.html url=page.url title=page.title mode="post" cta=page.share_cta %}
   <p style="margin-top:40px"><a class="btn" href="{{ t.blog_url | relative_url }}">{{ t.blog_all }}</a></p>
 </main>
+<script>
+(function(){
+  var art = document.querySelector('main.article'); if (!art) return;
+  [].forEach.call(art.querySelectorAll('img'), function(im){ im.setAttribute('draggable','false'); im.classList.add('is-protected'); });
+  ['contextmenu','dragstart'].forEach(function(ev){ art.addEventListener(ev, function(e){ if (e.target.closest && e.target.closest('img, .post-gallery a, .post-figure')) e.preventDefault(); }); });
+})();
+</script>
