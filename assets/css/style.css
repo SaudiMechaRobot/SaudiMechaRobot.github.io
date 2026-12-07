@@ -679,3 +679,18 @@ html,body{overflow-x:clip}
 
 .article img.is-protected{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 :lang(ja) .translations .tr-label{flex-basis:100%}
+
+/* home: club guide thumbnails (above team) */
+.gthumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.gthumb{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);min-width:0}
+.gthumb-img{display:block;aspect-ratio:4/3;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.gthumb-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.gthumb:hover .gthumb-img img,.gthumb:focus-visible .gthumb-img img{transform:scale(1.04)}
+.gthumb-en{margin-top:8px;font-size:clamp(18px,3vw,26px);font-weight:700;line-height:1.2;text-align:start}
+.gthumb h3{margin:0;font-size:16px;font-weight:500;color:var(--muted)}
+.gthumb p{margin:0;font-size:15px}
+.gthumb:hover .gthumb-en,.gthumb:focus-visible .gthumb-en{color:var(--hazard)}
+.gthumb.is-soon{opacity:.75;cursor:default}
+.gthumb.is-soon .gthumb-img{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--panel) 0 14px,transparent 14px 28px)}
+.gthumb-soon{padding:6px 14px;background:var(--hazard);color:var(--on-hazard);font-weight:700;font-size:15px}
+@media (prefers-reduced-motion:reduce){.gthumb-img img{transition:none}}

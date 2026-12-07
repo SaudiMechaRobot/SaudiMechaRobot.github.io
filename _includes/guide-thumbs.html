@@ -1,0 +1,21 @@
+{%- comment -%} بطاقات «أدلة النادي» في الصفحة الرئيسية العربية — فوق قسم الفريق {%- endcomment -%}
+{%- assign sa_post = site.posts | where: "ref", "saudi-visitor-guide" | first -%}
+<section id="guides"><div class="wrap">
+  <div class="head"><div><span class="tag plate">BAY 01 · GUIDES</span><h2>أدلة النادي للزوار</h2></div></div>
+  <div class="gthumbs">
+    {%- if sa_post %}
+    <a class="gthumb" href="{{ sa_post.url | relative_url }}">
+      <span class="gthumb-img"><img src="{{ '/assets/images/blog/saudi-guide/card.webp' | relative_url }}" alt="حي الطريف التاريخي في الدرعية" width="960" height="720" loading="lazy"></span>
+      <span class="gthumb-en" dir="ltr">Visit Saudi Arabia</span>
+      <h3>دليل النادي لزيارة السعودية</h3>
+      <p>للزوار اليابانيين والدوليين.</p>
+    </a>
+    {%- endif %}
+    <div class="gthumb is-soon" aria-disabled="true">
+      <span class="gthumb-img"><span class="gthumb-soon">قريبًا</span></span>
+      <span class="gthumb-en" dir="ltr">Visit Japan</span>
+      <h3>دليل النادي لزيارة اليابان</h3>
+      <p>للزوار السعوديين والدوليين.</p>
+    </div>
+  </div>
+</div></section>
