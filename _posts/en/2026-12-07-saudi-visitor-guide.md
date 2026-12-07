@@ -579,7 +579,7 @@ Madinah holds a special place for me: I had the opportunity to take part in the 
 |  | Muslims | Non-Muslims |
 | --- | --- | --- |
 | Visiting the city and its historic landmarks | Allowed | Allowed |
-| Viewing and photographing the Prophet's Mosque from public areas outside the Haram boundary | Allowed | Allowed, while respecting local rules and instructions |
+| Viewing and photographing the Prophet's Mosque from public areas outside the Prophet's Mosque precinct | Allowed | Allowed, while respecting local rules and instructions |
 | Entering the Prophet's Mosque and prayer areas | Allowed | Muslims only |
 | Visiting Al-Rawdah Al-Sharifah | With advance booking through the Nusuk app or website | — |
 
@@ -670,7 +670,7 @@ A trip of about 10 days across five destinations:
 | Diriyah | One evening | The UNESCO-listed At-Turaif District, and Bujairi Terrace with its restaurants and cafés |
 | Jeddah | 3 days | UNESCO-listed Historic Jeddah (Al-Balad), the Corniche and King Fahd's Fountain, and Al-Rahma Mosque |
 | AlUla | 2 days | Hegra (Mada'in Salih), Elephant Rock, Maraya and the Old Town |
-| Madinah | One night, combined with AlUla | The religious and spiritual atmosphere around the Prophet's Mosque; the Haram is for Muslims only, and non-Muslims are not permitted to enter Makkah |
+| Madinah | One night, combined with AlUla | The religious and spiritual atmosphere around the Prophet's Mosque; the Prophet's Mosque precinct is for Muslims only, and non-Muslims are not permitted to enter Makkah |
 
 **Suggested order:** Riyadh and Diriyah → fly to Jeddah → Haramain train to Madinah → drive to AlUla → fly back to Riyadh from AlUla airport.
 
