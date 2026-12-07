@@ -1,7 +1,7 @@
 ---
 ref: first-gunpla-guide
 title: "初心者ガイド：はじめてのガンプラ製作"
-description: ガンプラのグレードの違い、最初の一体の選び方、そして必要な基本の道具を紹介します。
+description: "はじめてガンプラを作る方のための初心者ガイド。HG・RG・MG・PGのグレードの違い、最初の一体の選び方、ニッパーやヤスリなど基本の道具を、リヤドのクラブSaudi Mecha Robotが紹介します。"
 category: GUIDE
 cover:
 authors: [_authors/thamer.md]

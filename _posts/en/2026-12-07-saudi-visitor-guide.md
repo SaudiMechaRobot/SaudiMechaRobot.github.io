@@ -2,7 +2,7 @@
 ref: saudi-visitor-guide
 title: "Visiting Saudi Arabia: Culture and Cities Through the Eyes of a Local"
 seo_title: "Saudi Arabia Visitor Guide | Saudi Mecha Robot"
-description: "A local's cultural guide to visiting Saudi Arabia: travel essentials, hospitality, food, and tips for Riyadh, Diriyah, Jeddah, AlUla and Madinah."
+description: "A local's cultural guide to visiting Saudi Arabia: travel essentials, hospitality, food, and practical tips for Riyadh, Diriyah, Jeddah, AlUla and Madinah."
 category: GUIDE
 guide: saudi
 cover: /assets/images/blog/saudi-guide/cover.webp
