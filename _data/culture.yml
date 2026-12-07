@@ -100,6 +100,10 @@
   location_en: Culture Palace, Diplomatic Quarter, Riyadh
   location_ja: カルチャーパレス（リヤド外交地区）
   image: /assets/images/culture/speech-contest-2024.webp
+  row_image: /assets/images/culture/speech-certificate.webp
+  row_image_alt: شهادة جائزة التشجيع في مسابقة الخطابة اليابانية الخامسة عشرة
+  row_image_alt_en: Encouragement Award certificate, 15th Japanese Speech Contest
+  row_image_alt_ja: 第15回日本語弁論大会 奨励賞の賞状
   image_size: wide
   image_fit: contain
   desc: شارك متحدثًا في مسابقة الخطابة باللغة اليابانية الخامسة عشرة، وألقى خطابًا باللغة اليابانية ضمن فئة المبتدئين نال عنه جائزة التشجيع، في تجربة أتاحت له التعبير عن أفكاره باليابانية والتواصل مع المهتمين باللغة في المملكة.
@@ -304,6 +308,10 @@
   image_alt: الرسام الياباني هيديوكي أوزاوا جالسًا بين أدوات الرسم وأعماله
   image_alt_en: Japanese painter Hideyuki Ozawa seated among his painting tools and works
   image_alt_ja: 画材と作品に囲まれて座る小沢英之氏
+  image2: /assets/images/culture/hideyuki-ozawa-interview-2011.webp
+  image2_alt: ثامر يحاور الفنان هيديوكي أوزاوا
+  image2_alt_en: Thamer interviewing artist Hideyuki Ozawa
+  image2_alt_ja: 小沢英之氏にインタビューするサーメル
   title_ja: 画家・小沢英之氏のアシスタント
   role: تطوّع · مساعد ومحاور
   role_en: Volunteer assistant & interviewer
@@ -312,12 +320,12 @@
   location: المملكة العربية السعودية
   location_en: Saudi Arabia
   location_ja: サウジアラビア
-  desc: تطوّع مساعدًا للفنان والرسام الياباني هيديوكي أوزاوا (小沢英之) خلال زيارته، ورافقه في لقائه بالتلفزيون السعودي – القناة الثانية، كما أجرى معه مقابلة عرّفت الجمهور السعودي بأعماله الفنية.
-  desc_en: Volunteered as assistant to Japanese painter Hideyuki Ozawa (小沢英之) during his visit, accompanying him to Saudi Television Channel 2. Also interviewed the artist, helping introduce his work to a Saudi audience.
-  desc_ja: 来訪された画家・小沢英之氏のアシスタントをボランティアで務め、サウジアラビアテレビ第2チャンネルへの訪問にも同行しました。また同氏へのインタビューを行い、その作品をサウジアラビアの人々に紹介しました。
-  summary: تطوّع مساعدًا للرسام هيديوكي أوزاوا خلال زيارته، ورافقه إلى التلفزيون السعودي – القناة الثانية، وأجرى معه مقابلة.
-  summary_en: Volunteered as the painter's assistant during his visit, accompanied him to Saudi Television Channel 2, and interviewed him.
-  summary_ja: 来訪中の小沢英之氏のアシスタントをボランティアで務め、サウジアラビアテレビ第2チャンネルへの訪問に同行し、インタビューも行いました。
+  desc: تطوّع مساعدًا للفنان والرسام الياباني هيديوكي أوزاوا (小沢英之) خلال زيارته، ورافقه في لقائه بالتلفزيون السعودي – القناة الأولى، كما أجرى معه مقابلة عرّفت الجمهور السعودي بأعماله الفنية.
+  desc_en: Volunteered as assistant to Japanese painter Hideyuki Ozawa (小沢英之) during his visit, accompanying him to Saudi Television Channel 1. Also interviewed the artist, helping introduce his work to a Saudi audience.
+  desc_ja: 来訪された画家・小沢英之氏のアシスタントをボランティアで務め、サウジアラビアテレビ第1チャンネルへの訪問にも同行しました。また同氏へのインタビューを行い、その作品をサウジアラビアの人々に紹介しました。
+  summary: تطوّع مساعدًا للرسام هيديوكي أوزاوا خلال زيارته، ورافقه إلى التلفزيون السعودي – القناة الأولى، وأجرى معه مقابلة.
+  summary_en: Volunteered as the painter's assistant during his visit, accompanied him to Saudi Television Channel 1, and interviewed him.
+  summary_ja: 来訪中の小沢英之氏のアシスタントをボランティアで務め、サウジアラビアテレビ第1チャンネルへの訪問に同行し、インタビューも行いました。
 - type: personal
   title: الجناح الياباني في مهرجان الجنادرية الـ26
   title_en: Japan Pavilion, 26th Janadriyah Festival
