@@ -18,6 +18,9 @@
     {%- assign th_cls = "cx-row-thumb" -%}{%- if ci.thumb_wide -%}{%- assign th_cls = "cx-row-thumb is-wide" -%}{%- endif -%}
     <div class="cx-row-thumbs"><a class="{{ th_cls }}" href="{{ ci.image_url | default: ci.image | relative_url }}" target="_blank" rel="noopener"><img src="{{ ci.image | relative_url }}" alt="{{ ia | escape }}" loading="lazy" decoding="async"></a>
       {%- if ci.image2 %}<a class="{{ th_cls }}" href="{{ ci.image2_url | default: ci.image2 | relative_url }}" target="_blank" rel="noopener"><img src="{{ ci.image2 | relative_url }}" alt="{{ ia2 | escape }}" loading="lazy" decoding="async"></a>{% endif %}</div>
+    {%- elsif ci.row_image %}
+    {%- assign rk = "row_image_alt_" | append: L -%}{%- if L == "ar" -%}{%- assign ra = ci.row_image_alt | default: ct -%}{%- else -%}{%- assign ra = ci[rk] | default: ct -%}{%- endif -%}
+    <div class="cx-row-thumbs"><a class="cx-row-thumb" href="{{ ci.row_image | relative_url }}" target="_blank" rel="noopener"><img src="{{ ci.row_image | relative_url }}" alt="{{ ra | escape }}" loading="lazy" decoding="async"></a></div>
     {%- endif %}
     <div class="cx-row-text">
       <h4 dir="auto">{{ ct }}</h4>
