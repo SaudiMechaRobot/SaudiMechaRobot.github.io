@@ -1,21 +1,35 @@
-{%- comment -%} بطاقات «أدلة النادي» في الصفحة الرئيسية العربية — فوق قسم الفريق {%- endcomment -%}
-{%- assign sa_post = site.posts | where: "ref", "saudi-visitor-guide" | first -%}
+{%- comment -%} بطاقات «أدلة النادي» في الصفحة الرئيسية (العربية والإنجليزية واليابانية) — فوق قسم الفريق {%- endcomment -%}
+{%- assign gl = L | default: "ar" -%}
+{%- assign sa_post = site.posts | where: "ref", "saudi-visitor-guide" | where: "lang", gl | first -%}
+{%- if gl == "en" -%}
+  {%- assign g_title = "Club guides for visitors" -%}{%- assign g_sa_alt = "The historic At-Turaif District in Diriyah" -%}
+  {%- assign g_sa_h = "The club's guide to visiting Saudi Arabia" -%}{%- assign g_sa_p = "For international visitors." -%}
+  {%- assign g_soon = "Coming soon" -%}{%- assign g_jp_h = "The club's guide to visiting Japan" -%}{%- assign g_jp_p = "For Saudi and international visitors." -%}
+{%- elsif gl == "ja" -%}
+  {%- assign g_title = "クラブの訪問ガイド" -%}{%- assign g_sa_alt = "ディルイーヤの歴史地区トライフ" -%}
+  {%- assign g_sa_h = "クラブのサウジアラビア訪問ガイド" -%}{%- assign g_sa_p = "海外からの旅行者向け。" -%}
+  {%- assign g_soon = "近日公開" -%}{%- assign g_jp_h = "クラブの日本訪問ガイド" -%}{%- assign g_jp_p = "サウジ・海外からの旅行者向け。" -%}
+{%- else -%}
+  {%- assign g_title = "أدلة النادي للزوار" -%}{%- assign g_sa_alt = "حي الطريف التاريخي في الدرعية" -%}
+  {%- assign g_sa_h = "دليل النادي لزيارة السعودية" -%}{%- assign g_sa_p = "للزوار الدوليين." -%}
+  {%- assign g_soon = "قريبًا" -%}{%- assign g_jp_h = "دليل النادي لزيارة اليابان" -%}{%- assign g_jp_p = "للزوار السعوديين والدوليين." -%}
+{%- endif -%}
 <section id="guides"><div class="wrap">
-  <div class="head"><div><span class="tag plate">BAY 01 · GUIDES</span><h2>أدلة النادي للزوار</h2></div></div>
+  <div class="head"><div><span class="tag plate">BAY 01 · GUIDES</span><h2>{{ g_title }}</h2></div></div>
   <div class="gthumbs">
     {%- if sa_post %}
     <a class="gthumb" href="{{ sa_post.url | relative_url }}">
-      <span class="gthumb-img"><img src="{{ '/assets/images/blog/saudi-guide/card.webp' | relative_url }}" alt="حي الطريف التاريخي في الدرعية" width="960" height="720" loading="lazy"></span>
+      <span class="gthumb-img"><img src="{{ '/assets/images/blog/saudi-guide/card.webp' | relative_url }}" alt="{{ g_sa_alt }}" width="960" height="720" loading="lazy"></span>
       <span class="gthumb-en" dir="ltr">Visit Saudi Arabia</span>
-      <h3>دليل النادي لزيارة السعودية</h3>
-      <p>للزوار الدوليين.</p>
+      <h3>{{ g_sa_h }}</h3>
+      <p>{{ g_sa_p }}</p>
     </a>
     {%- endif %}
     <div class="gthumb is-soon" aria-disabled="true">
-      <span class="gthumb-img"><span class="gthumb-soon">قريبًا</span></span>
+      <span class="gthumb-img"><span class="gthumb-soon">{{ g_soon }}</span></span>
       <span class="gthumb-en" dir="ltr">Visit Japan</span>
-      <h3>دليل النادي لزيارة اليابان</h3>
-      <p>للزوار السعوديين والدوليين.</p>
+      <h3>{{ g_jp_h }}</h3>
+      <p>{{ g_jp_p }}</p>
     </div>
   </div>
 </div></section>
