@@ -7,7 +7,7 @@ category: NEWS
 share_cta: "If you enjoyed this story of Go Nagai's works returning from the ashes, share it with fellow Mazinger Z and Grendizer fans"
 cover: /assets/images/blog/go-nagai-kyoto-cover.webp
 image: /assets/images/blog/go-nagai-kyoto-cover.jpg
-last_modified_at: 2026-12-10T09:40:00+03:00
+last_modified_at: 2026-12-11T12:45:00+03:00
 authors: [_authors/thamer.md]
 ---
 On 1 January 2024, the **Noto Peninsula earthquake** struck central Japan, and the fire that followed completely destroyed the **Go Nagai Wonderland Museum** (永井豪記念館) in **Wajima**. Everyone assumed its contents were lost, yet **108 original artworks** and a number of figures were later recovered, almost miraculously, from inside the burnt-out building.
@@ -18,11 +18,11 @@ These works are now on show in the exhibition «**不滅の力 永井豪 ―永�
 
 ## A Museum Born from One Earthquake and Lost in Another
 
-The museum opened in **2009** on the famous morning-market street of **Wajima**, Go Nagai's hometown, and welcomed around **12,000 visitors** a year. Remarkably, it was originally built as part of the reconstruction efforts after the **2007** Noto earthquake, only to burn down 15 years later in the next one.
+The museum opened in **2009** on the famous morning-market street of **Wajima**, Go Nagai's hometown, and welcomed around **12,000 visitors** a year. Remarkably, it was originally built as part of the reconstruction efforts after the **2007** Noto earthquake, only to burn down in the next one, 15 years after it opened.
 
 <figure class="post-figure"><img src="/assets/images/blog/go-nagai-museum-wajima.webp" alt="The Go Nagai Wonderland Museum in Wajima before the earthquake" width="1200" height="795" loading="lazy"><figcaption>The Go Nagai Wonderland Museum in Wajima before the earthquake</figcaption></figure>
 
-Although the outer walls were scorched black, the **fire-protection measures** installed when the museum opened shielded what was inside. 108 original artworks and around 25 figures survived almost intact and were later restored.
+Although the outer walls were scorched black, the **fire-protection measures** installed when the museum opened shielded what was inside. 108 original artworks and 25 figures survived almost intact and were later restored.
 
 ## What's in the Exhibition?
 
@@ -73,7 +73,7 @@ He says he feels truly alive when he draws manga, and that giving it up would fe
 - **Dates:** 28 November 2026 to 11 January 2027
 - **Hours:** 10:00–18:00 (Fridays until 19:30)
 - **Closed:** Mondays (open on 11 January) and 28 December to 4 January
-- **Tickets:** ¥1,600 adults, ¥1,200 university and high-school students, ¥700 junior-high and elementary students, free for preschool children
+- **Tickets:** ¥1,600 adults, ¥1,200 university and high-school students, ¥700 junior-high and elementary students, free for preschoolers
 
 The official exhibition catalogue is published by **Futabasha** and includes the works that survived the fire and the new manga in full.
 

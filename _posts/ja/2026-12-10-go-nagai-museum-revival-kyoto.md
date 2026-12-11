@@ -7,7 +7,7 @@ category: NEWS
 share_cta: "焼け跡からよみがえった永井豪作品のニュースを、マジンガーZやグレンダイザーが好きなお友だちにもシェアしてください"
 cover: /assets/images/blog/go-nagai-kyoto-cover.webp
 image: /assets/images/blog/go-nagai-kyoto-cover.jpg
-last_modified_at: 2026-12-10T09:40:00+03:00
+last_modified_at: 2026-12-11T12:45:00+03:00
 authors: [_authors/thamer.md]
 ---
 2024年1月1日に発生した**能登半島地震**と、その後の火災によって、石川県**輪島市**の**永井豪記念館**は全焼しました。展示物はすべて失われたと思われていましたが、外壁が黒く焼けた建物の中から、**原画108点**とフィギュア類が奇跡的に見つかりました。
@@ -20,7 +20,7 @@ authors: [_authors/thamer.md]
 
 ## 地震から生まれ、地震で焼けた記念館
 
-永井豪記念館は**2009年**、永井さんの故郷である輪島の朝市通りに開館し、毎年約**1万2000人**が訪れる観光スポットでした。もともとは2007年の能登半島地震の復興事業として設立が進められた施設で、その15年後、次の能登半島地震による火災で全焼しました。
+永井豪記念館は**2009年**、永井さんの故郷である輪島の朝市通りに開館し、毎年約**1万2000人**が訪れる観光スポットでした。もともとは2007年の能登半島地震の復興事業として設立が進められた施設で、開館から15年後、次の能登半島地震による火災で全焼しました。
 
 <figure class="post-figure"><img src="/assets/images/blog/go-nagai-museum-wajima.webp" alt="被災前の輪島市・永井豪記念館" width="1200" height="795" loading="lazy"><figcaption>被災前の永井豪記念館（輪島市）</figcaption></figure>
 
