@@ -3,8 +3,8 @@ ref: one-story-two-cultures
 title: "قصة واحدة بين ثقافتين"
 description: باحثة في دراسات الترجمة السمعبصرية تروي كيف قادتها ذكريات الأنمي المدبلج إلى دراسة انتقال الأعمال اليابانية إلى الثقافة العربية.
 category: CULTURE
-cover: /assets/images/blog/one-story-two-cultures-cover.webp
-image: /assets/images/blog/one-story-two-cultures-cover.jpg
+cover: /assets/images/blog/one-story-two-cultures-studio.webp
+image: /assets/images/blog/one-story-two-cultures-studio.jpg
 guest_authors:
   - name: Snowy
     role: Audiovisual Translation Researcher
@@ -21,7 +21,7 @@ guest_authors:
 
 ومع مرور الوقت وازدياد اهتمامي باللغات والترجمة، بدأت أتساءل عن النسخ اليابانية الأصلية لهذه الأعمال: هل كانت الشخصيات تقول الأشياء نفسها؟ وهل كانت القصص تحمل الرسائل والمعاني ذاتها التي عرفناها في طفولتنا؟ وإلى أي مدى أثّرت الدبلجة العربية في الطريقة التي فهمنا بها هذه الأعمال وتعلّقنا بشخصياتها؟
 
-<figure class="post-figure"><img src="/assets/images/blog/one-story-two-cultures-studio.webp" alt="استوديو دبلجة: مؤدية صوت ومؤدية صغيرة أمام الميكروفون وعلى الشاشة شخصية أنمي" width="1290" height="851" loading="lazy"><figcaption>الدبلجة عملية ثقافية تعيد تقديم القصة لجمهور جديد</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/one-story-two-cultures-cover.webp" alt="من الأنمي الياباني إلى الدبلجة العربية" width="1440" height="960" loading="lazy"><figcaption>من الأنمي الياباني إلى الدبلجة العربية</figcaption></figure>
 
 ## من الذكريات إلى البحث
 
