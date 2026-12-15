@@ -3,8 +3,8 @@ ref: one-story-two-cultures
 title: "One Story, Two Cultures"
 description: An audiovisual translation researcher on how childhood memories of dubbed anime led her to study how Japanese works travel into Arab culture.
 category: CULTURE
-cover: /assets/images/blog/one-story-two-cultures-cover.webp
-image: /assets/images/blog/one-story-two-cultures-cover.jpg
+cover: /assets/images/blog/one-story-two-cultures-studio.webp
+image: /assets/images/blog/one-story-two-cultures-studio.jpg
 guest_authors:
   - name: Snowy
     role: Audiovisual Translation Researcher
@@ -21,7 +21,7 @@ My interest in Japanese anime began in childhood, when Japanese series dubbed in
 
 Over time, as my interest in languages and translation grew, I began to wonder about the original Japanese versions of these works. Did the characters say the same things? Did the stories carry the same messages and meanings we knew as children? And how far did the Arabic dubbing shape the way we understood these works and grew attached to their characters?
 
-<figure class="post-figure"><img src="/assets/images/blog/one-story-two-cultures-studio.webp" alt="A dubbing studio: a voice actress and a young performer at the microphone, with an anime character on screen" width="1290" height="851" loading="lazy"><figcaption>Dubbing is a cultural process that re-introduces a story to a new audience</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/one-story-two-cultures-cover.webp" alt="From Japanese animation to Arabic dubbing" width="1440" height="960" loading="lazy"><figcaption>From Japanese animation to Arabic dubbing</figcaption></figure>
 
 ## From memories to research
 
