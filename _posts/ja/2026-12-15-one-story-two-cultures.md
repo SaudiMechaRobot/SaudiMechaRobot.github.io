@@ -3,8 +3,8 @@ ref: one-story-two-cultures
 title: "ひとつの物語、ふたつの文化"
 description: 視聴覚翻訳の研究者が、子どもの頃に親しんだアラビア語吹き替えアニメの記憶から、日本の作品がアラブ文化へと渡る過程の研究に至るまでを語ります。
 category: CULTURE
-cover: /assets/images/blog/one-story-two-cultures-cover.webp
-image: /assets/images/blog/one-story-two-cultures-cover.jpg
+cover: /assets/images/blog/one-story-two-cultures-studio.webp
+image: /assets/images/blog/one-story-two-cultures-studio.jpg
 guest_authors:
   - name: Snowy
     role: Audiovisual Translation Researcher
@@ -21,7 +21,7 @@ guest_authors:
 
 やがて言語や翻訳への関心が深まるにつれ、これらの作品の日本語のオリジナル版について考えるようになりました。登場人物は同じことを言っていたのだろうか。物語は、私たちが子どもの頃に受け取ったのと同じメッセージや意味を持っていたのだろうか。そして、アラビア語の吹き替えは、私たちの作品の理解や登場人物への愛着に、どれほど影響を与えたのだろうか。
 
-<figure class="post-figure"><img src="/assets/images/blog/one-story-two-cultures-studio.webp" alt="吹き替えスタジオでマイクに向かう声優と子役、画面にはアニメのキャラクター" width="1290" height="851" loading="lazy"><figcaption>吹き替えは、物語を新しい観客へと届け直す文化的な営みです</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/one-story-two-cultures-cover.webp" alt="日本のアニメからアラビア語吹き替えへ" width="1440" height="960" loading="lazy"><figcaption>日本のアニメからアラビア語吹き替えへ</figcaption></figure>
 
 ## 思い出から研究へ
 
