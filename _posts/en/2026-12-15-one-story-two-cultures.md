@@ -1,5 +1,6 @@
 ---
 ref: one-story-two-cultures
+pin: 3
 title: "One Story, Two Cultures"
 description: An audiovisual translation researcher on how childhood memories of dubbed anime led her to study how Japanese works travel into Arab culture.
 category: CULTURE
