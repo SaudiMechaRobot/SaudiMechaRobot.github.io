@@ -1,5 +1,6 @@
 ---
 ref: one-story-two-cultures
+pin: 3
 title: "ひとつの物語、ふたつの文化"
 description: 視聴覚翻訳の研究者が、子どもの頃に親しんだアラビア語吹き替えアニメの記憶から、日本の作品がアラブ文化へと渡る過程の研究に至るまでを語ります。
 category: CULTURE
@@ -11,7 +12,7 @@ guest_authors:
     link: mailto:Tiny.snowy@gmail.com
     bio: "Wijdan Mohammed, a researcher in audiovisual translation studies with an interest in dubbing and cultural exchange. Contact: Tiny.snowy@gmail.com"
     bio_ar: "وجدان محمد، باحثة في دراسات الترجمة السمعبصرية، ومهتمة بالدبلجة والتبادل الثقافي. للتواصل: Tiny.snowy@gmail.com"
-    bio_ja: "ウィジュダーン・ムハンマド。視聴覚翻訳研究の研究者で、吹き替えと文化交流に関心を持つ。連絡先：Tiny.snowy@gmail.com"
+    bio_ja: "ウィジュダーン・ムハンマド。視聴覚翻訳研究の研究者で、Saudi Mecha Robotの共同創設者。吹き替えと文化交流に関心を持つ。連絡先：Tiny.snowy@gmail.com"
 ---
 <p class="mail-line">著者への連絡先：<a class="mail-hl" href="mailto:Tiny.snowy@gmail.com">Tiny.snowy@gmail.com</a></p>
 
