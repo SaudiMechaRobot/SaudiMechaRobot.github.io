@@ -7,10 +7,10 @@ category: CULTURE
 cover: /assets/images/blog/one-story-two-cultures-studio.webp
 image: /assets/images/blog/one-story-two-cultures-studio.jpg
 guest_authors:
-  - name: Snowy
+  - name: وجدان
     role: Audiovisual Translation Researcher
     link: mailto:Tiny.snowy@gmail.com
-    bio: "Wijdan Mohammed, a researcher in audiovisual translation studies with an interest in dubbing and cultural exchange. Contact: Tiny.snowy@gmail.com"
+    bio: "Wejdan Mohammed, a researcher in audiovisual translation studies with an interest in dubbing and cultural exchange. Contact: Tiny.snowy@gmail.com"
     bio_ar: "وجدان محمد، باحثة في دراسات الترجمة السمعبصرية، ومهتمة بالدبلجة والتبادل الثقافي. للتواصل: Tiny.snowy@gmail.com"
     bio_ja: "ウィジュダーン・ムハンマド。視聴覚翻訳研究の研究者で、吹き替えと文化交流に関心を持つ。連絡先：Tiny.snowy@gmail.com"
 ---
