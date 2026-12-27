@@ -705,6 +705,8 @@ image: /assets/images/blog/saudi-guide/cover.jpg
 
 تضم المملكة العربية السعودية مدنًا ووجهات متنوعة تستحق الزيارة، ولكل منها طابعها الخاص؛ من أجواء أبها وطبيعتها الجبلية، إلى تراث حائل، وواحات الأحساء.
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/45.webp" alt="مدرجات زراعية خضراء على سفوح جبال أبها" width="1600" height="901" loading="lazy"><figcaption>أبها وطبيعتها الجبلية — تصوير: ثامر</figcaption></figure>
+
 لم يكن هدف هذا الدليل تقديم قائمة شاملة، بل مشاركة المدن والأماكن التي نعرفها من تجاربنا. نأمل أن تساعدك هذه النصائح على التخطيط لزيارتك واكتشاف جوانب جميلة من السعودية، وأن تكون بداية لتجارب أخرى في مدنها ومناطقها المتنوعة.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/43.webp" alt="نخيل كثيف تعلوه أبراج طينية بالطراز النجدي تحت سماء زرقاء" width="1600" height="1065" loading="lazy"><figcaption>النخيل في السعودية — تصوير: ثامر</figcaption></figure>
