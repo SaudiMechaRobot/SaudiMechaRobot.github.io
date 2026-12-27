@@ -236,6 +236,10 @@ image: /assets/images/blog/saudi-guide/cover.jpg
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/08.webp" alt="أيدي حرفيين يعملون على الجلد والخشب والفضة" width="1600" height="1600" loading="lazy"><figcaption>حرف ومشغولات تقليدية — تصوير: ثامر</figcaption></figure>
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/40.webp" alt="محل في سوق الزل بباب خشبي نجدي منقوش يعرض المسابح والعصي" width="1600" height="901" loading="lazy"><figcaption>أحد محلات سوق الزل — تصوير: ثامر</figcaption></figure>
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/41.webp" alt="مطاعم شعبية وجلسات خارجية في سكة الأطعمة بجوار سوق الزل" width="1600" height="901" loading="lazy"><figcaption>سكة الأطعمة بجوار سوق الزل — تصوير: ثامر</figcaption></figure>
+
 **المتحف الوطني السعودي**
 
 إذا أردت فهم تاريخ المملكة بصورة أوسع، فالمتحف الوطني يستحق الزيارة. يعرض تاريخ شبه الجزيرة العربية وتطورها عبر العصور، من الفترات القديمة إلى قيام الدولة السعودية الحديثة.
