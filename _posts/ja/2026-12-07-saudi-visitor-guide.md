@@ -118,6 +118,8 @@ image: /assets/images/blog/saudi-guide/cover.jpg
 
 デーツを添えたサウジコーヒーは、おもてなしを象徴する存在です。家庭やマジュリス（客間・集いの場）、お祝いの席、そして多くの伝統的なカフェで出会えます。味わう機会があれば、サウジの社会習慣を少しだけ垣間見ることができるはずです。
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/42.webp" alt="装飾された木箱に入ったナッツ入りのデーツ" width="1600" height="1065" loading="lazy"><figcaption>ナッツを詰めたデーツ ― 撮影：サーメル</figcaption></figure>
+
 ### 服装と身だしなみ
 
 伝統的な服装は日常生活の中に今もはっきりと息づいています。男性の一般的な服装はトーブで、シュマーグやグトラという頭布と合わせて着ることが多いです。正式な場だけでなく、仕事や訪問、普段の生活でも着られています。仕事以外の時間には、ジーンズやシャツなどカジュアルな服装の男性も多くいます。
@@ -228,6 +230,8 @@ Saudi Mecha Robot にとって、リヤドは特別な街です。クラブの�
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/07.webp" alt="ディーラ地区の白い柱が並ぶ回廊" width="1600" height="1903" loading="lazy"><figcaption>ディーラ地区のナジュド建築 ― 撮影：サーメル</figcaption></figure>
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/44.webp" alt="ディーラ地区の伝統的な木の窓に施された赤・青・黄・緑の幾何学模様の彫刻" width="1600" height="1065" loading="lazy"><figcaption>ディーラ地区の伝統的な木の窓の彫刻 ― 撮影：サーメル</figcaption></figure>
+
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/33.webp" alt="ヤシの木やランタン、サウジ国旗が並ぶ夜のカスル・アル・フクムの門" width="1600" height="901" loading="lazy"><figcaption>リヤド中心部のカスル・アル・フクム周辺 ― 撮影：サーメル</figcaption></figure>
 
 **ザル市場（スーク・アル・ザル）**
@@ -235,6 +239,10 @@ Saudi Mecha Robot にとって、リヤドは特別な街です。クラブの�
 マスマク城の近くにある、リヤドでも古い伝統的な市場の一つです。お店を巡りながら、伝統工芸品や骨董品、古い品々に出会い、昔ながらの商いの風景を感じることができます。
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/08.webp" alt="革や木、銀を加工する職人の手" width="1600" height="1600" loading="lazy"><figcaption>伝統的な手仕事と工芸 ― 撮影：サーメル</figcaption></figure>
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/40.webp" alt="数珠や杖を扱う、彫刻が施されたナジュド様式の木の扉のあるズル市場の店" width="1600" height="901" loading="lazy"><figcaption>ズル市場の店 ― 撮影：サーメル</figcaption></figure>
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/41.webp" alt="ズル市場の隣にあるフード通りの食堂と屋外席" width="1600" height="901" loading="lazy"><figcaption>ズル市場の隣のフード通り ― 撮影：サーメル</figcaption></figure>
 
 **サウジアラビア国立博物館**
 
@@ -300,7 +308,13 @@ Saudi Mecha Robot にとって、リヤドは特別な街です。クラブの�
 
 さまざまな国や文化をテーマにしたエリアやパビリオンがあり、レストランやショー、アトラクションも楽しめます。
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/37.webp" alt="夜のブールバード・ワールド、ギリシャ風のエリアの上を通るロープウェイ" width="1600" height="901" loading="lazy"><figcaption>ブールバード・ワールドのエリアの上を通るロープウェイ ― 撮影：サーメル</figcaption></figure>
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/39.webp" alt="ブールバード・ワールドのエジプトエリアで夜にライトアップされたスフィンクスとピラミッドのレプリカ" width="1600" height="901" loading="lazy"><figcaption>ブールバード・ワールドのエジプトエリア ― 撮影：サーメル</figcaption></figure>
+
 中でも目玉の一つが、日本のキャラクター「グレンダイザー」の像で、高さは約33.7メートルあります。これほど大きなグレンダイザー像がリヤドにあることは、私にとって特別な体験です。日本のアニメを象徴する存在と、サウジアラビアの新しいエンターテインメントが一つになっているからです。
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/38.webp" alt="ブールバード・ワールドの湖畔、ライトアップされた日本エリアの建物に囲まれたグレンダイザー像" width="1600" height="901" loading="lazy"><figcaption>ブールバード・ワールドの日本エリアに立つグレンダイザー像 ― 撮影：サーメル</figcaption></figure>
 
 ブールバード・ワールドはリヤド・シーズンと連動しているため、営業時間やイベントは事前に確認してください。
 
@@ -691,4 +705,8 @@ Saudi Mecha Robot にとって、リヤドは特別な街です。クラブの�
 
 サウジアラビアには、それぞれに個性を持った、訪れる価値のある街や場所がたくさんあります。山の自然と空気に包まれたアブハー、伝統が息づくハーイル、そしてアル・アハサーのオアシス。
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/45.webp" alt="アブハの山の斜面に広がる緑の段々畑" width="1600" height="901" loading="lazy"><figcaption>アブハと山の自然 ― 撮影：サーメル</figcaption></figure>
+
 このガイドの目的は、すべてを網羅することではなく、私たちが実際に知っている街や場所を紹介することでした。これらのヒントが皆さんの旅の計画に役立ち、サウジアラビアの美しい一面との出会いにつながれば幸いです。そして、この国のさまざまな街や地域を巡る、新しい旅の始まりになりますように。
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/43.webp" alt="青空の下、ナジュド様式の土の塔がのぞくヤシの木々" width="1600" height="1065" loading="lazy"><figcaption>サウジアラビアのヤシの木 ― 撮影：サーメル</figcaption></figure>

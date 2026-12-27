@@ -118,6 +118,8 @@ Don't hesitate to start a conversation or ask people for directions; many Saudis
 
 Saudi coffee with dates is one of the most visible expressions of hospitality. You will find it in homes, majlis gatherings and celebrations, as well as in many traditional cafés. If you get the chance to try it, it will give you a small glimpse into Saudi social customs.
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/42.webp" alt="Dates stuffed with nuts in a decorated wooden box" width="1600" height="1065" loading="lazy"><figcaption>Dates stuffed with nuts — Photo: Thamer</figcaption></figure>
+
 ### Dress and appearance
 
 Traditional clothing is very present in daily life. The most common garment for men is the thobe, often worn with a shemagh or ghutra headscarf. It is not reserved for formal occasions; men wear it to work, on visits and in everyday life. Many men also wear casual clothes such as jeans and shirts outside working hours.
@@ -228,6 +230,8 @@ One of Riyadh's most important historic landmarks, linked to King Abdulaziz's re
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/07.webp" alt="Arcades with white columns in the Al Dirah district" width="1600" height="1903" loading="lazy"><figcaption>Najdi architecture in the Al Dirah district — Photo: Thamer</figcaption></figure>
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/44.webp" alt="Colourful geometric carvings on a traditional wooden window in Al Dirah, in red, blue, yellow and green" width="1600" height="1065" loading="lazy"><figcaption>Carvings on a traditional wooden window in Al Dirah — Photo: Thamer</figcaption></figure>
+
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/33.webp" alt="The gate of Qasr Al Hukm at night with palm trees, lanterns and the Saudi flag" width="1600" height="901" loading="lazy"><figcaption>The Qasr Al Hukm area in central Riyadh — Photo: Thamer</figcaption></figure>
 
 **Souq Al Zal**
@@ -235,6 +239,10 @@ One of Riyadh's most important historic landmarks, linked to King Abdulaziz's re
 Close to Masmak Fortress, this is one of Riyadh's oldest traditional markets. You can wander among its shops, discover heritage products, traditional crafts, antiques and old collectibles, and see a side of the city's traditional commercial life.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/08.webp" alt="Hands of craftspeople working with leather, wood and silver" width="1600" height="1600" loading="lazy"><figcaption>Traditional crafts and handiwork — Photo: Thamer</figcaption></figure>
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/40.webp" alt="A shop in Souq Al-Zal with a carved Najdi wooden door, selling prayer beads and walking canes" width="1600" height="901" loading="lazy"><figcaption>A shop in Souq Al-Zal — Photo: Thamer</figcaption></figure>
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/41.webp" alt="Popular eateries and outdoor seating in the food alley next to Souq Al-Zal" width="1600" height="901" loading="lazy"><figcaption>The food alley next to Souq Al-Zal — Photo: Thamer</figcaption></figure>
 
 **National Museum of Saudi Arabia**
 
@@ -300,7 +308,13 @@ An entertainment destination with restaurants, cafés, games, attractions and ar
 
 Features zones and pavilions inspired by different cultures and countries, along with restaurants, shows and entertainment.
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/37.webp" alt="Cable car above a Greek-inspired area of Boulevard World at night" width="1600" height="901" loading="lazy"><figcaption>The cable car above one of Boulevard World's zones — Photo: Thamer</figcaption></figure>
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/39.webp" alt="Sphinx and pyramid replicas lit up at night in the Egyptian zone of Boulevard World" width="1600" height="901" loading="lazy"><figcaption>The Egyptian zone at Boulevard World — Photo: Thamer</figcaption></figure>
+
 One of its highlights is a statue of the Japanese character Grendizer, about 33.7 metres tall. Seeing a Grendizer statue of this size in Riyadh is a special experience for me, because it brings together an icon of Japanese anime and a modern entertainment experience in Saudi Arabia.
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/38.webp" alt="The Grendizer statue among the lit-up buildings of the Japanese zone by the lake at Boulevard World" width="1600" height="901" loading="lazy"><figcaption>The Grendizer statue in the Japanese zone of Boulevard World — Photo: Thamer</figcaption></figure>
 
 Boulevard World is tied to Riyadh Season, so check opening times and events before you go.
 
@@ -691,4 +705,8 @@ A trip of about 10 days across five destinations:
 
 Saudi Arabia has many diverse cities and destinations worth visiting, each with its own character: from the mountain air and landscapes of Abha, to the heritage of Hail and the oases of Al-Ahsa.
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/45.webp" alt="Green farming terraces on the mountain slopes of Abha" width="1600" height="901" loading="lazy"><figcaption>Abha and its mountain landscapes — Photo: Thamer</figcaption></figure>
+
 This guide was never meant to be a complete list, but a way to share the cities and places we know from our own experience. We hope these tips help you plan your visit and discover beautiful sides of Saudi Arabia, and that they become the start of more journeys through its many cities and regions.
+
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/43.webp" alt="Dense palm trees topped by Najdi-style mud towers under a blue sky" width="1600" height="1065" loading="lazy"><figcaption>Palm trees in Saudi Arabia — Photo: Thamer</figcaption></figure>
