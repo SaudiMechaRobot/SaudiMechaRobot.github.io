@@ -302,6 +302,8 @@ image: /assets/images/blog/saudi-guide/cover.jpg
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/37.webp" alt="التلفريك فوق منطقة مستوحاة من العمارة اليونانية في بوليفارد وورلد ليلًا" width="1600" height="901" loading="lazy"><figcaption>التلفريك فوق إحدى مناطق بوليفارد وورلد — تصوير: ثامر</figcaption></figure>
 
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/39.webp" alt="مجسم أبو الهول والأهرامات مضاءً ليلًا في المنطقة المصرية ببوليفارد وورلد" width="1600" height="901" loading="lazy"><figcaption>المنطقة المصرية في بوليفارد وورلد — تصوير: ثامر</figcaption></figure>
+
 ومن أبرز معالمها تمثال شخصية جريندايزر اليابانية، بارتفاع يقارب 33.7 مترًا. ووجود تمثال جريندايزر بهذا الحجم في الرياض تجربة مميزة بالنسبة لي، لأنه يجمع بين أحد رموز الأنمي الياباني وتجربة ترفيهية حديثة في السعودية.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/38.webp" alt="تمثال جريندايزر بين مباني المنطقة اليابانية المضيئة على البحيرة في بوليفارد وورلد" width="1600" height="901" loading="lazy"><figcaption>تمثال جريندايزر في المنطقة اليابانية ببوليفارد وورلد — تصوير: ثامر</figcaption></figure>
