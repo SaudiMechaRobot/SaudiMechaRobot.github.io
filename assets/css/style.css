@@ -698,3 +698,13 @@ html,body{overflow-x:clip}
 @media (min-width:760px){.cx-list--compact .cx-photos{margin:18px;margin-inline-end:0;align-self:start}}
 .prose a.mail-hl,.prose .mail-hl{color:var(--hazard);font-weight:700;text-decoration:none;border-bottom:1px solid var(--hazard)}
 .prose .mail-line{color:var(--muted);margin:0 0 20px}
+
+/* ---------- guide index ---------- */
+.guide-toc{margin:0 0 32px;padding:16px;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--hazard)}
+.guide-toc .toc-title{margin:0 0 10px;font-family:var(--f-display);font-weight:800;font-size:20px}
+.toc-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.prose .toc-links a,.prose .toc-back a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:6px 10px;border:1px solid var(--line);background:var(--panel-2);color:var(--ink);font-weight:700;font-size:16px;line-height:1.35;text-decoration:none}
+.prose .toc-back a{border-color:var(--hazard);color:var(--hazard);margin-top:32px}
+.prose .toc-links a:hover,.prose .toc-links a:focus-visible{border-color:var(--hazard);color:var(--hazard)}
+.prose h2[id],.guide-toc{scroll-margin-top:215px}
+@media (max-width:700px){.toc-links{grid-template-columns:repeat(2,minmax(0,1fr))}.prose h2[id],.guide-toc{scroll-margin-top:250px}}

@@ -8,6 +8,18 @@ guide: saudi
 cover: /assets/images/blog/saudi-guide/cover.webp
 image: /assets/images/blog/saudi-guide/cover.jpg
 ---
+<nav class="guide-toc" id="guide-index" aria-label="Contents">
+<p class="toc-title">Contents</p>
+<div class="toc-links">
+<a href="#before-you-travel">Before you travel</a>
+<a href="#culture">Culture and etiquette</a>
+<a href="#riyadh">Riyadh</a>
+<a href="#jeddah">Jeddah</a>
+<a href="#alula">AlUla</a>
+<a href="#madinah">Madinah</a>
+</div>
+</nav>
+
 ## Introduction
 
 This is not an official tourist guide, nor a checklist of places to visit. It is a cultural guide in which I present Saudi Arabia as I know it: as a citizen who has lived here, and as an amateur photographer who travels between its heritage sites, cities and landscapes.
@@ -39,7 +51,7 @@ Saudi Arabia today is about much more than oil and Makkah. In recent years it ha
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/36.webp" alt="An Esports World Cup match with the audience in front of the stage" width="1600" height="901" loading="lazy"><figcaption>Esports World Cup 2025 — Photo: Thamer</figcaption></figure>
 
-## Before you travel
+## Before you travel {#before-you-travel}
 
 ### The basics
 
@@ -66,7 +78,7 @@ Autumn and winter, when the weather is mild. The best period varies slightly by 
 | AlUla | October to April |
 | Madinah | October to March; visitor numbers rise during the Hajj and Umrah seasons, Ramadan and school holidays |
 
-This overlaps with Riyadh Season, whose 2026 edition began on 21 October and runs for 10 weeks.
+This overlaps with Riyadh Season, which usually starts in autumn and ends in spring. For exact dates and tickets, I recommend following [webook.com](https://webook.com/){:target="_blank" rel="noopener"}.
 
 ### Clothing and preparation
 
@@ -86,14 +98,14 @@ Apart from Makkah and Madinah, Saudi cities are not walkable, much like some Ame
 
 | Purpose | App or website |
 | --- | --- |
-| Tickets for events, concerts and seasons | Webook app |
-| Riyadh Metro tickets | Darb app |
-| Booking a visit to Al-Rawdah Al-Sharifah | Nusuk app or website |
-| Haramain train tickets | https://sar.hhr.sa/ |
-| AlUla tours and tickets | experiencealula.com |
-| Diriyah | https://www.diriyah.sa/ |
-| Translation | Google Translate |
-| Getting around cities | Ride-hailing apps |
+| Tickets for events, concerts and seasons | [Webook app (webook.com)](https://webook.com/){:target="_blank" rel="noopener"} |
+| Riyadh Metro tickets | [Darb app](https://www.rpt.sa/){:target="_blank" rel="noopener"} |
+| Booking a visit to Al-Rawdah Al-Sharifah | [Nusuk app or website](https://www.nusuk.sa/){:target="_blank" rel="noopener"} |
+| Haramain train tickets | [sar.hhr.sa](https://sar.hhr.sa/){:target="_blank" rel="noopener"} |
+| AlUla tours and tickets | [experiencealula.com](https://www.experiencealula.com/){:target="_blank" rel="noopener"} |
+| Diriyah | [diriyah.sa](https://www.diriyah.sa/){:target="_blank" rel="noopener"} |
+| Translation | [Google Translate](https://translate.google.com/){:target="_blank" rel="noopener"} |
+| Getting around cities | We recommend [Uber](https://www.uber.com/){:target="_blank" rel="noopener"} |
 
 ### If something goes wrong
 
@@ -108,7 +120,7 @@ Apart from Makkah and Madinah, Saudi cities are not walkable, much like some Ame
 | Ambulance in other regions | 997 |
 | Civil Defense in other regions | 998 |
 
-## Culture and etiquette
+## Culture and etiquette {#culture}
 
 ### Welcome and hospitality
 
@@ -119,6 +131,12 @@ Don't hesitate to start a conversation or ask people for directions; many Saudis
 Saudi coffee with dates is one of the most visible expressions of hospitality. You will find it in homes, majlis gatherings and celebrations, as well as in many traditional cafés. If you get the chance to try it, it will give you a small glimpse into Saudi social customs.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/42.webp" alt="Dates stuffed with nuts in a decorated wooden box" width="1600" height="1065" loading="lazy"><figcaption>Dates stuffed with nuts — Photo: Thamer</figcaption></figure>
+
+### Prayer times
+
+In Islam there are five daily prayers, and you will hear the call to prayer (adhan) in every part of the Kingdom. Music in public places is turned off during the adhan.
+
+Mosques are everywhere, and you will find prayer rooms at tourist sites and shopping centres. In the past, shops used to close at prayer times; now they stay open.
 
 ### Dress and appearance
 
@@ -208,7 +226,7 @@ Photography in public places and at tourist landmarks is generally allowed, as l
 
 The general rule: if taking a photo bothers someone or intrudes on their privacy, don't take it, or ask permission first. Most people don't mind you photographing landmarks, but respecting privacy makes the experience easier and more welcoming.
 
-## Riyadh
+## Riyadh {#riyadh}
 
 Riyadh combines the history of the Arabian Peninsula with modern capital-city life. It is a vast city with historic sites, traditional markets and cultural centres, alongside modern districts, entertainment destinations and a wide variety of restaurants and cafés.
 
@@ -280,7 +298,7 @@ Diriyah deserves several hours of your day, or a full evening, without rushing. 
 
 <figure class="post-figure"><video src="/assets/images/blog/saudi-guide/diriyah-oud.mp4" controls playsinline preload="metadata" width="720" height="1280"></video><figcaption>The atmosphere of Diriyah: playing the oud — Video: Thamer</figcaption></figure>
 
-> **Before you go:** Check entry requirements and ticket availability for At-Turaif and Bujairi Terrace in advance, especially on weekends and in peak seasons, on the official website: https://www.diriyah.sa/
+> **Before you go:** Check entry requirements and ticket availability for At-Turaif and Bujairi Terrace in advance, especially on weekends and in peak seasons, on the official website: [diriyah.sa](https://www.diriyah.sa/){:target="_blank" rel="noopener"}
 
 ### Modern Riyadh and entertainment
 
@@ -329,9 +347,9 @@ Before you go, check opening times and tickets on the official websites:
 
 | Destination | Official website |
 | --- | --- |
-| Qiddiya | https://qiddiya.com/ |
-| Six Flags Qiddiya City | https://sixflagsqiddiyacity.com/ |
-| Aquarabia | https://aquarabiaqiddiyacity.com/ |
+| Qiddiya | [qiddiya.com](https://qiddiya.com/){:target="_blank" rel="noopener"} |
+| Six Flags Qiddiya City | [sixflagsqiddiyacity.com](https://sixflagsqiddiyacity.com/){:target="_blank" rel="noopener"} |
+| Aquarabia | [aquarabiaqiddiyacity.com](https://aquarabiaqiddiyacity.com/){:target="_blank" rel="noopener"} |
 
 ### Edge of the World
 
@@ -367,7 +385,7 @@ You may also want a hotel close to a metro station. However, some tourist destin
 
 This is not an official list of tourist attractions, but a route I suggest from personal experience and the visits I arrange with my guests. Riyadh is a large city and getting between its destinations takes some planning, but it gives visitors a chance to see the beautiful contrast between its rich history and its modern life.
 
-## Jeddah
+## Jeddah {#jeddah}
 
 Jeddah is a coastal city on the Red Sea, known for its trading and maritime history, its historic districts and its lively seaside atmosphere. It blends traditional Hijazi character with modern life, and is famous for its old markets, restaurants, cafés and sea views.
 
@@ -395,7 +413,7 @@ Opening times and access vary from site to site, so check before you go. The old
 
 If you are interested in art and modern visual experiences, this could be a different addition to your trip. It offers interactive digital art experiences built on light, sound and imagery, and is located in Culture Square in Al-Balad, near Al-Arbaeen Lagoon.
 
-> **Note:** A temporary closure was announced from 16 November 2026 until further notice, so check the official website before planning a visit: https://teamlab-jeddah.com/
+> **Note:** A temporary closure was announced from 16 November 2026 until further notice, so check the official website before planning a visit: [teamlab-jeddah.com](https://teamlab-jeddah.com/){:target="_blank" rel="noopener"}
 
 **Islamic Arts Biennale**
 
@@ -427,7 +445,7 @@ A modern shopping and lifestyle complex in the Al-Zahra district, combining indo
 
 One of Jeddah's advantages is its easy connection to Madinah and AlUla, making it a good starting point for a trip that combines the coast, history, nature and heritage.
 
-- **To Madinah:** By Haramain High-Speed Railway in about two hours from Jeddah station. There is also a train station at King Abdulaziz International Airport, convenient if you are arriving by air. Bookings and timetables: https://sar.hhr.sa/
+- **To Madinah:** By Haramain High-Speed Railway in about two hours from Jeddah station. There is also a train station at King Abdulaziz International Airport, convenient if you are arriving by air. Bookings and timetables: [sar.hhr.sa](https://sar.hhr.sa/){:target="_blank" rel="noopener"}
 - **From Madinah to AlUla:** About three to four hours by car.
 
 ### Where to stay in Jeddah
@@ -451,7 +469,7 @@ Jeddah is a large city and travel between some areas can take a while, so choose
 
 Jeddah has a character all its own, combining a history of the sea and trade, Hijazi culture and modern coastal life. Don't limit your visit to the landmarks: take time to wander Al-Balad, enjoy the sea, try the restaurants and cafés, and soak up the city's everyday atmosphere. If time allows, make it the start of a wider journey to Madinah and AlUla.
 
-## AlUla
+## AlUla {#alula}
 
 AlUla is one of the Kingdom's most remarkable destinations, with a blend of history, nature and desert rock formations. Located in the northwest of the country, it has archaeological sites from ancient civilisations, along with green oases, mountains and valleys that give it a character different from other Saudi cities.
 
@@ -459,7 +477,7 @@ It is famous for the archaeological site of Hegra, the first Saudi site to be in
 
 The distances between AlUla's sites make advance planning important. I recommend at least three days to explore the highlights without rushing. If you only have two days, focus on Hegra, Elephant Rock at sunset and the Old Town in the evening.
 
-> **Booking platform:** Most tours, tickets and activities in AlUla are booked through the official platform experiencealula.com. Booking ahead is recommended, especially in peak seasons.
+> **Booking platform:** Most tours, tickets and activities in AlUla are booked through the official platform [experiencealula.com](https://www.experiencealula.com/){:target="_blank" rel="noopener"}. Booking ahead is recommended, especially in peak seasons.
 
 ### Historic and heritage sites
 
@@ -578,7 +596,7 @@ Book your accommodation early, especially in winter and during festivals and maj
 
 AlUla brings together the history of ancient civilisations, desert landscapes, and contemporary art and culture. Don't limit your visit to Hegra or Elephant Rock; the variety of sites and experiences is what makes it worth several days. Take your time in the oasis and the Old Town, enjoy the mountains at sunset, and don't miss AlUla's night sky.
 
-## Madinah
+## Madinah {#madinah}
 
 Madinah is one of the most important historic and religious cities in the Kingdom, and holds a special place in the hearts of Muslims for its connection to the life of the Prophet Muhammad ﷺ and his migration there. Beyond the Prophet's Mosque, it has historic landmarks and museums that introduce visitors to important aspects of its history and culture.
 
@@ -674,19 +692,19 @@ Madinah is not just a stop for visiting the Prophet's Mosque; it is a city with 
 
 ## More experiences and tips
 
-### Suggested itinerary
+### How many days does each city need?
 
-A trip of about 10 days across five destinations:
+These are suggested lengths for each destination on its own, not a single travel route. Pick what suits your time and interests:
 
-| Destination | Length | Highlights |
+| Destination | Suggested length | Highlights |
 | --- | --- | --- |
 | Riyadh | 3 days | National Museum, Masmak Fortress, Kingdom Centre Tower and Sky Bridge, King Abdullah Financial District (KAFD), Boulevard, Roshn Front, Souq Al Zal, and a half-day trip to the Edge of the World |
-| Diriyah | One evening | The UNESCO-listed At-Turaif District, and Bujairi Terrace with its restaurants and cafés |
+| Diriyah | A few hours, or an evening | The UNESCO-listed At-Turaif District, and Bujairi Terrace with its restaurants and cafés |
 | Jeddah | 3 days | UNESCO-listed Historic Jeddah (Al-Balad), the Corniche and King Fahd's Fountain, and Al-Rahma Mosque |
-| AlUla | 2 days | Hegra (Mada'in Salih), Elephant Rock, Maraya and the Old Town |
-| Madinah | One night, combined with AlUla | The religious and spiritual atmosphere around the Prophet's Mosque; the Prophet's Mosque precinct is for Muslims only, and non-Muslims are not permitted to enter Makkah |
+| AlUla | 3 days, or 2 if your time is limited | Hegra (Mada'in Salih), Elephant Rock, Maraya and the Old Town |
+| Madinah | 2 days | The religious and spiritual atmosphere around the Prophet's Mosque; the Prophet's Mosque precinct is for Muslims only, and non-Muslims are not permitted to enter Makkah |
 
-**Suggested order:** Riyadh and Diriyah → fly to Jeddah → Haramain train to Madinah → drive to AlUla → fly back to Riyadh from AlUla airport.
+Plans differ with each visitor: many people visit only AlUla, while others go to Madinah by train from Jeddah.
 
 ### Experiences not to miss
 
@@ -710,3 +728,5 @@ Saudi Arabia has many diverse cities and destinations worth visiting, each with 
 This guide was never meant to be a complete list, but a way to share the cities and places we know from our own experience. We hope these tips help you plan your visit and discover beautiful sides of Saudi Arabia, and that they become the start of more journeys through its many cities and regions.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/43.webp" alt="Dense palm trees topped by Najdi-style mud towers under a blue sky" width="1600" height="1065" loading="lazy"><figcaption>Palm trees in Saudi Arabia — Photo: Thamer</figcaption></figure>
+
+<p class="toc-back"><a href="#guide-index">↑ Back to contents</a></p>
