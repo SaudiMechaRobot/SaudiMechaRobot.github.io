@@ -246,11 +246,11 @@ Saudi Mecha Robot にとって、リヤドは特別な街です。クラブの�
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/35.webp" alt="日干しレンガの塔が並ぶマスマク城と、その前に立つ訪問者" width="1600" height="1200" loading="lazy"><figcaption>マスマク城 ― 撮影：サーメル</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/06.webp" alt="ディーラ地区にある、アーチ型の窓と木の扉を持つ日干しレンガの建物" width="1600" height="1600" loading="lazy"><figcaption>リヤド中心部のディーラ地区 ― 撮影：サーメル</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/06.webp" alt="リヤドのムラッバ宮殿の、アーチ型の窓と木の扉を持つ日干しレンガの建物" width="1600" height="1600" loading="lazy"><figcaption>リヤドの国立博物館に隣接するムラッバ宮殿 ― 撮影：サーメル</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/07.webp" alt="ディーラ地区の白い柱が並ぶ回廊" width="1600" height="1903" loading="lazy"><figcaption>ディーラ地区のナジュド建築 ― 撮影：サーメル</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/07.webp" alt="ムラッバ宮殿の白い柱が並ぶ回廊" width="1600" height="1903" loading="lazy"><figcaption>ムラッバ宮殿のナジュド建築 ― 撮影：サーメル</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/44.webp" alt="ディーラ地区の伝統的な木の窓に施された赤・青・黄・緑の幾何学模様の彫刻" width="1600" height="1065" loading="lazy"><figcaption>ディーラ地区の伝統的な木の窓の彫刻 ― 撮影：サーメル</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/44.webp" alt="ムラッバ宮殿の伝統的な木の窓に施された赤・青・黄・緑の幾何学模様の彫刻" width="1600" height="1065" loading="lazy"><figcaption>ムラッバ宮殿の伝統的な木の窓の彫刻 ― 撮影：サーメル</figcaption></figure>
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/33.webp" alt="ヤシの木やランタン、サウジ国旗が並ぶ夜のカスル・アル・フクムの門" width="1600" height="901" loading="lazy"><figcaption>リヤド中心部のカスル・アル・フクム周辺 ― 撮影：サーメル</figcaption></figure>
 

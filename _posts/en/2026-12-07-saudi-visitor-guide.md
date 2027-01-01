@@ -246,11 +246,11 @@ One of Riyadh's most important historic landmarks, linked to King Abdulaziz's re
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/35.webp" alt="Masmak Fortress with its mud-brick towers and a visitor in front" width="1600" height="1200" loading="lazy"><figcaption>Masmak Fortress — Photo: Thamer</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/06.webp" alt="A mud-brick building with arched windows and a wooden door in the Al Dirah district" width="1600" height="1600" loading="lazy"><figcaption>The Al Dirah district in central Riyadh — Photo: Thamer</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/06.webp" alt="A mud-brick building with arched windows and a wooden door at Murabba Palace in Riyadh" width="1600" height="1600" loading="lazy"><figcaption>Murabba Palace, next to the National Museum in Riyadh — Photo: Thamer</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/07.webp" alt="Arcades with white columns in the Al Dirah district" width="1600" height="1903" loading="lazy"><figcaption>Najdi architecture in the Al Dirah district — Photo: Thamer</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/07.webp" alt="Arcades with white columns at Murabba Palace" width="1600" height="1903" loading="lazy"><figcaption>Najdi architecture at Murabba Palace — Photo: Thamer</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/44.webp" alt="Colourful geometric carvings on a traditional wooden window in Al Dirah, in red, blue, yellow and green" width="1600" height="1065" loading="lazy"><figcaption>Carvings on a traditional wooden window in Al Dirah — Photo: Thamer</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/44.webp" alt="Colourful geometric carvings on a traditional wooden window at Murabba Palace, in red, blue, yellow and green" width="1600" height="1065" loading="lazy"><figcaption>Carvings on a traditional wooden window at Murabba Palace — Photo: Thamer</figcaption></figure>
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/33.webp" alt="The gate of Qasr Al Hukm at night with palm trees, lanterns and the Saudi flag" width="1600" height="901" loading="lazy"><figcaption>The Qasr Al Hukm area in central Riyadh — Photo: Thamer</figcaption></figure>
 

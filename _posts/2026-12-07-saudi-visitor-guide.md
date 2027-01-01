@@ -246,11 +246,11 @@ image: /assets/images/blog/saudi-guide/cover.jpg
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/35.webp" alt="قصر المصمك بأبراجه الطينية وزائر أمامه" width="1600" height="1200" loading="lazy"><figcaption>قصر المصمك — تصوير: ثامر</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/06.webp" alt="مبنى طيني بنوافذ مقوسة وباب خشبي في حي الديرة" width="1600" height="1600" loading="lazy"><figcaption>حي الديرة في وسط الرياض — تصوير: ثامر</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/06.webp" alt="مبنى طيني بنوافذ مقوسة وباب خشبي في قصر المربع بالرياض" width="1600" height="1600" loading="lazy"><figcaption>قصر المربع بجوار المتحف الوطني في الرياض — تصوير: ثامر</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/07.webp" alt="أروقة بأعمدة بيضاء في حي الديرة" width="1600" height="1903" loading="lazy"><figcaption>العمارة النجدية في حي الديرة — تصوير: ثامر</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/07.webp" alt="أروقة بأعمدة بيضاء في قصر المربع" width="1600" height="1903" loading="lazy"><figcaption>العمارة النجدية في قصر المربع — تصوير: ثامر</figcaption></figure>
 
-<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/44.webp" alt="نقوش ملونة هندسية على نافذة خشبية تقليدية في حي الديرة بألوان الأحمر والأزرق والأصفر والأخضر" width="1600" height="1065" loading="lazy"><figcaption>نقوش نافذة خشبية تقليدية في حي الديرة — تصوير: ثامر</figcaption></figure>
+<figure class="post-figure"><img src="/assets/images/blog/saudi-guide/44.webp" alt="نقوش ملونة هندسية على نافذة خشبية تقليدية في قصر المربع بألوان الأحمر والأزرق والأصفر والأخضر" width="1600" height="1065" loading="lazy"><figcaption>نقوش نافذة خشبية تقليدية في قصر المربع — تصوير: ثامر</figcaption></figure>
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/33.webp" alt="بوابة قصر الحكم ليلًا بالنخيل والفوانيس والعلم السعودي" width="1600" height="901" loading="lazy"><figcaption>منطقة قصر الحكم في وسط الرياض — تصوير: ثامر</figcaption></figure>
 
