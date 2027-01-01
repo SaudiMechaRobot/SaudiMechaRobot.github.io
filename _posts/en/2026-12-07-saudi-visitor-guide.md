@@ -30,6 +30,8 @@ I share things you may not find in the usual guides: how Saudis welcome their gu
 
 For official information, such as visas and regulations, I always refer you to the official sources.
 
+Most Saudi cities are developing and changing continuously, from tourism and services to roads and more, so some information online may not be up to date. I recommend checking official websites and accounts before you visit.
+
 ## Why we made this guide
 
 We put this guide together at the Saudi Mecha Robot club, which is based in Riyadh, where most of our team lives. Some of our members and friends are in Jeddah.
