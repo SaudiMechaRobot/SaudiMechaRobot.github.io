@@ -318,11 +318,15 @@ Saudi Mecha Robot にとって、リヤドは特別な街です。クラブの�
 
 **ブールバード・シティ（Boulevard City）**
 
+<p class="place-note">通年営業 · 毎日16:00〜翌2:00 · 入場無料</p>
+
 レストランやカフェ、ゲーム、アトラクション、散策エリアが揃ったエンターテインメントスポットです。家族連れや幅広い年代に向いており、夜がいちばんにぎわいます。
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/14.webp" alt="スクリーンが光る夜のブールバード・シティ" width="1600" height="1051" loading="lazy"><figcaption>夜のブールバード・シティ ― 撮影：サーメル</figcaption></figure>
 
 **ブールバード・ワールド（Boulevard World）**
+
+<p class="place-note">リヤド・シーズンに合わせて営業 · 入場にはチケットの購入が必要 · <a href="https://webook.com/" target="_blank" rel="noopener">Webook</a> のサイトとアプリで確認</p>
 
 さまざまな国や文化をテーマにしたエリアやパビリオンがあり、レストランやショー、アトラクションも楽しめます。
 

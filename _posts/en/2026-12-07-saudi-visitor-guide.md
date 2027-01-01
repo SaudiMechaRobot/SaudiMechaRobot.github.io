@@ -318,11 +318,15 @@ Riyadh has modern malls with international and local brands, restaurants, cafés
 
 **Boulevard City**
 
+<p class="place-note">Open all year · Daily, 4:00 PM to 2:00 AM · Free entry</p>
+
 An entertainment destination with restaurants, cafés, games, attractions and areas to stroll. It suits families and all ages, and the atmosphere is liveliest in the evening.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/14.webp" alt="Boulevard City at night with its illuminated screens" width="1600" height="1051" loading="lazy"><figcaption>Boulevard City at night — Photo: Thamer</figcaption></figure>
 
 **Boulevard World**
+
+<p class="place-note">Open during Riyadh Season · Entry ticket required · Check the <a href="https://webook.com/" target="_blank" rel="noopener">Webook</a> website and app</p>
 
 Features zones and pavilions inspired by different cultures and countries, along with restaurants, shows and entertainment.
 

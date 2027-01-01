@@ -318,11 +318,15 @@ image: /assets/images/blog/saudi-guide/cover.jpg
 
 **بوليفارد سيتي (Boulevard City)**
 
+<p class="place-note">مفتوح طول السنة · يوميًا من 4 مساءً إلى 2 صباحًا · الدخول مجاني</p>
+
 وجهة ترفيهية تضم مطاعم ومقاهي وألعابًا وأنشطة ترفيهية ومناطق للتنزه. تناسب العائلات ومختلف الأعمار، وتكون أجواؤها أكثر حيوية في المساء.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/14.webp" alt="بوليفارد سيتي ليلًا بشاشاته المضيئة" width="1600" height="1051" loading="lazy"><figcaption>بوليفارد سيتي ليلًا — تصوير: ثامر</figcaption></figure>
 
 **بوليفارد وورلد (Boulevard World)**
+
+<p class="place-note">يتزامن وقته مع موسم الرياض · يتطلب شراء تذكرة للدخول · راجع موقع وتطبيق <a href="https://webook.com/" target="_blank" rel="noopener">ويبوك (webook.com)</a></p>
 
 تضم مناطق وأجنحة مستوحاة من ثقافات ودول متعددة، إلى جانب المطاعم والعروض والأنشطة الترفيهية.
 
