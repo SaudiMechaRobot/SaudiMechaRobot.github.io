@@ -374,7 +374,7 @@ You may also want a hotel close to a metro station. However, some tourist destin
 ### Practical tips for Riyadh
 
 - **Best time:** October to March, when the weather is mild and there are many events, outdoor activities and entertainment seasons.
-- **Getting around:** The metro is a good option in the areas it covers, but ride-hailing apps may suit some trips better because the city is so large. Map out your stops in advance and allow for the distances between them.
+- **Getting around:** The metro is a good option in the areas it covers, but ride-hailing apps may suit some trips better because the city is so large. To find the nearest station and plan your route, use the [Darb app](https://www.rpt.sa/){:target="_blank" rel="noopener"} for the Riyadh metro and buses, or [Google Maps](https://www.google.com/maps){:target="_blank" rel="noopener"}, which is the most commonly used. Map out your stops in advance and allow for the distances between them.
 
 **Photo spots I recommend**
 
