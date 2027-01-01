@@ -42,12 +42,12 @@ image: /assets/images/blog/saudi-guide/cover.jpg
 
 今のサウジアラビアは、石油とメッカだけの国ではありません。近年は「ビジョン2030」のもとで急速に変化していることで知られています。
 
-- **観光：** 国際観光客の受け入れを始め、アルウラ、ディルイーヤ、紅海などの観光地を開発しています。
-- **エンターテインメント：** リヤド・シーズンやコンサート、スポーツなど、エンターテインメントへの大規模な投資が進んでいます。
-- **eスポーツとゲーム：** Esports World Cup や Savvy Games Group など、この分野をリードしています。
+- **観光：** 国際観光客の受け入れを始め（[Visit Saudi](https://www.visitsaudi.com/){:target="_blank" rel="noopener"}）、アルウラ、ディルイーヤ、紅海などの観光地を開発しています。
+- **エンターテインメント：** [リヤド・シーズン](https://riyadhseason.com/){:target="_blank" rel="noopener"}やコンサート、スポーツなど、エンターテインメントへの大規模な投資が進んでいます。
+- **eスポーツとゲーム：** [Esports World Cup](https://esportsworldcup.com/){:target="_blank" rel="noopener"} や [Savvy Games Group](https://savvygames.com/){:target="_blank" rel="noopener"} など、この分野をリードしています。
 - **デジタル化：** 電子政府の分野で世界トップクラスに入るほどのデジタル化を遂げました。
 - **経済：** 経済の多角化が進み、女性の社会進出も広がっています。
-- **クリエイティブ産業：** ミスク財団傘下のマンガプロダクションズ（Manga Productions）のように、サウジ発のオリジナル作品を制作し、日本のスタジオとも協力する企業が登場し、アニメ・マンガの国内制作が始まっています。アラブのアニメ・マンガのコミュニティも成長しています。
+- **クリエイティブ産業：** [ミスク財団](https://misk.org.sa/){:target="_blank" rel="noopener"}傘下の[マンガプロダクションズ（Manga Productions）](https://manga.com.sa/){:target="_blank" rel="noopener"}のように、サウジ発のオリジナル作品を制作し、日本のスタジオとも協力する企業が登場し、アニメ・マンガの国内制作が始まっています。[マンガ・アラビア（Manga Arabia）](https://mangaarabia.com/){:target="_blank" rel="noopener"}の登場とともに、アラブのアニメ・マンガのコミュニティも成長しています。
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/36.webp" alt="eスポーツワールドカップの試合とステージ前の観客" width="1600" height="901" loading="lazy"><figcaption>Esports World Cup 2025 ― 撮影：サーメル</figcaption></figure>
 
@@ -342,7 +342,7 @@ Saudi Mecha Robot にとって、リヤドは特別な街です。クラブの�
 
 ### キディーヤ――郊外のエンターテインメント拠点
 
-キディーヤはリヤド中心部から約45kmの場所にある、王国を代表する大規模エンターテインメント・プロジェクトです。車で40〜60分ほどかかります（出発地や交通状況によります）。複数の施設を回るなら、丸一日あけておくのがおすすめです。
+キディーヤはリヤド中心部から約45kmの場所にある、王国を代表する大規模エンターテインメント・プロジェクトです。車で40〜60分ほどかかります（出発地や交通状況によります）。メトロなら、オレンジラインで Jeddah Road 駅まで行き、そこからパークのチケットを持つ人向けの無料シャトルバスに乗れます。複数の施設を回るなら、丸一日あけておくのがおすすめです。
 
 - **Six Flags Qiddiya City：** 絶叫系からファミリー向けまでアトラクションが揃うテーマパーク。高さ・速さ・長さで世界記録を樹立したコースター「Falcon's Flight」が目玉です。
 - **Aquarabia Qiddiya City：** スライダーやアトラクションなど、家族連れや冒険好きが楽しめるウォーターパークです。

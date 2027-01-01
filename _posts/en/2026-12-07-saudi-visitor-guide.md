@@ -42,12 +42,12 @@ So you will find two kinds of information here: official information, for which 
 
 Saudi Arabia today is about much more than oil and Makkah. In recent years it has become known for its rapid transformation under Vision 2030:
 
-- **Tourism:** The country has opened its doors to international tourism and is developing destinations such as AlUla, Diriyah and the Red Sea.
-- **Entertainment:** Major investment in entertainment, including Riyadh Season, concerts and sports.
-- **Esports and gaming:** A leading position in the field, with the Esports World Cup and Savvy Games Group.
+- **Tourism:** The country has opened its doors to international tourism ([Visit Saudi](https://www.visitsaudi.com/){:target="_blank" rel="noopener"}) and is developing destinations such as AlUla, Diriyah and the Red Sea.
+- **Entertainment:** Major investment in entertainment, including [Riyadh Season](https://riyadhseason.com/){:target="_blank" rel="noopener"}, concerts and sports.
+- **Esports and gaming:** A leading position in the field, with the [Esports World Cup](https://esportsworldcup.com/){:target="_blank" rel="noopener"} and [Savvy Games Group](https://savvygames.com/){:target="_blank" rel="noopener"}.
 - **Digital transformation:** A digital leap that has placed the Kingdom among the world's leaders in e-government.
 - **Economy:** Notable economic diversification and growing participation of women in the workforce.
-- **Creative industries:** The rise of local anime and manga production, through companies such as Manga Productions, part of the Misk Foundation, which produces original Saudi works and collaborates with Japanese studios, alongside a growing Arab anime and manga community.
+- **Creative industries:** The rise of local anime and manga production, through companies such as [Manga Productions](https://manga.com.sa/){:target="_blank" rel="noopener"}, part of the [Misk Foundation](https://misk.org.sa/){:target="_blank" rel="noopener"}, which produces original Saudi works and collaborates with Japanese studios, alongside [Manga Arabia](https://mangaarabia.com/){:target="_blank" rel="noopener"} and a growing Arab anime and manga community.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/36.webp" alt="An Esports World Cup match with the audience in front of the stage" width="1600" height="901" loading="lazy"><figcaption>Esports World Cup 2025 — Photo: Thamer</figcaption></figure>
 
@@ -342,7 +342,7 @@ Boulevard World is tied to Riyadh Season, so check opening times and events befo
 
 ### Qiddiya: an entertainment destination outside the city
 
-Qiddiya is about 45 km from central Riyadh and is one of the Kingdom's major entertainment projects. The drive takes about 40 to 60 minutes, depending on your starting point and traffic. It is best to set aside a full day if you want to visit more than one attraction there.
+Qiddiya is about 45 km from central Riyadh and is one of the Kingdom's major entertainment projects. The drive takes about 40 to 60 minutes, depending on your starting point and traffic. Or go by metro: take the Orange Line to Jeddah Road Station, then the free shuttle bus for park ticket holders. It is best to set aside a full day if you want to visit more than one attraction there.
 
 - **Six Flags Qiddiya City:** A theme park with thrill rides and family rides, including Falcon's Flight, which has set world records for height, speed and length.
 - **Aquarabia Qiddiya City:** A water park with slides, rides and water experiences for families and adventure lovers.
