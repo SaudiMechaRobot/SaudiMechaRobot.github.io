@@ -138,7 +138,7 @@ Saudi coffee with dates is one of the most visible expressions of hospitality. Y
 
 In Islam there are five daily prayers, and you will hear the call to prayer (adhan) in every part of the Kingdom. Music in public places is turned off during the adhan.
 
-Mosques are everywhere, and you will find prayer rooms at tourist sites and shopping centres. In the past, shops used to close at prayer times; now they stay open.
+Mosques are everywhere, and you will find prayer rooms at tourist sites and shopping centres. In the past, shops used to close at prayer times; now they stay open, except during the Friday prayer, which is held at midday on Fridays.
 
 ### Dress and appearance
 
