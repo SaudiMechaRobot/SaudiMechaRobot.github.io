@@ -344,6 +344,15 @@ Boulevard World is tied to Riyadh Season, so check opening times and events befo
 
 Qiddiya is about 45 km from central Riyadh and is one of the Kingdom's major entertainment projects. The drive takes about 40 to 60 minutes, depending on your starting point and traffic. Or go by metro: take the Orange Line to Jeddah Road Station, then the free shuttle bus for park ticket holders. It is best to set aside a full day if you want to visit more than one attraction there.
 
+<figure class="post-figure">
+<div class="post-gallery qiddiya-gallery">
+<a href="/assets/images/blog/saudi-guide/qiddiya-aquarabia.webp" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-aquarabia.webp" alt="Rock-carved foxes above the wave pool at Aquarabia in Qiddiya City" width="1600" height="1066" loading="lazy"></a>
+<a class="logo-tile" href="https://qiddiya.com/" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-logo.webp" alt="Qiddiya logo" width="600" height="600" loading="lazy"></a>
+<a href="/assets/images/blog/saudi-guide/qiddiya-six-flags.webp" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-six-flags.webp" alt="The entrance of Six Flags Qiddiya City" width="1600" height="1066" loading="lazy"></a>
+</div>
+<figcaption>Aquarabia and Six Flags in Qiddiya City — Source: Saudi Press Agency (SPA), CC BY-SA 4.0. Logo: property of Qiddiya Investment Company.</figcaption>
+</figure>
+
 - **Six Flags Qiddiya City:** A theme park with thrill rides and family rides, including Falcon's Flight, which has set world records for height, speed and length.
 - **Aquarabia Qiddiya City:** A water park with slides, rides and water experiences for families and adventure lovers.
 

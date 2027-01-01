@@ -344,6 +344,15 @@ image: /assets/images/blog/saudi-guide/cover.jpg
 
 تقع القدية على بعد نحو 45 كيلومترًا من وسط الرياض، وهي من المشاريع الترفيهية الكبرى في المملكة. تستغرق الرحلة إليها نحو 40 إلى 60 دقيقة بالسيارة، بحسب نقطة الانطلاق وحالة المرور. أو بالمترو: المسار البرتقالي إلى محطة طريق جدة، ثم الباص المجاني لحاملي تذاكر المتنزه. ومن الأفضل تخصيص يوم كامل لها إذا أردت زيارة أكثر من وجهة داخلها.
 
+<figure class="post-figure">
+<div class="post-gallery qiddiya-gallery">
+<a href="/assets/images/blog/saudi-guide/qiddiya-aquarabia.webp" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-aquarabia.webp" alt="ثعلبان منحوتان في الصخر فوق مسبح الأمواج في أكواريبيا بمدينة القدية" width="1600" height="1066" loading="lazy"></a>
+<a class="logo-tile" href="https://qiddiya.com/" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-logo.webp" alt="شعار القدية" width="600" height="600" loading="lazy"></a>
+<a href="/assets/images/blog/saudi-guide/qiddiya-six-flags.webp" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-six-flags.webp" alt="مدخل متنزه Six Flags في مدينة القدية" width="1600" height="1066" loading="lazy"></a>
+</div>
+<figcaption>أكواريبيا وSix Flags في مدينة القدية — المصدر: وكالة الأنباء السعودية (واس)، CC BY-SA 4.0. الشعار ملك لشركة القدية للاستثمار.</figcaption>
+</figure>
+
 - **Six Flags Qiddiya City:** مدينة ألعاب تضم ألعاب تشويق وألعابًا للعائلات، ومن أبرزها لعبة Falcon's Flight التي حققت أرقامًا قياسية عالمية في الارتفاع والسرعة والطول.
 - **Aquarabia Qiddiya City:** وجهة مائية تضم منزلقات وألعابًا وتجارب مائية تناسب العائلات ومحبي المغامرات.
 

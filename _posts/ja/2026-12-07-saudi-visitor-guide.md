@@ -344,6 +344,15 @@ Saudi Mecha Robot にとって、リヤドは特別な街です。クラブの�
 
 キディーヤはリヤド中心部から約45kmの場所にある、王国を代表する大規模エンターテインメント・プロジェクトです。車で40〜60分ほどかかります（出発地や交通状況によります）。メトロなら、オレンジラインで Jeddah Road 駅まで行き、そこからパークのチケットを持つ人向けの無料シャトルバスに乗れます。複数の施設を回るなら、丸一日あけておくのがおすすめです。
 
+<figure class="post-figure">
+<div class="post-gallery qiddiya-gallery">
+<a href="/assets/images/blog/saudi-guide/qiddiya-aquarabia.webp" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-aquarabia.webp" alt="キディーヤ・シティのアクアラビア、波のプールを見下ろす岩のキツネ像" width="1600" height="1066" loading="lazy"></a>
+<a class="logo-tile" href="https://qiddiya.com/" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-logo.webp" alt="キディーヤのロゴ" width="600" height="600" loading="lazy"></a>
+<a href="/assets/images/blog/saudi-guide/qiddiya-six-flags.webp" target="_blank" rel="noopener"><img src="/assets/images/blog/saudi-guide/qiddiya-six-flags.webp" alt="シックス・フラッグス・キディーヤ・シティの入口" width="1600" height="1066" loading="lazy"></a>
+</div>
+<figcaption>キディーヤ・シティのアクアラビア（Aquarabia）とシックス・フラッグス（Six Flags） ― 出典：サウジ通信（SPA）、CC BY-SA 4.0。ロゴはキディーヤ・インベストメント・カンパニーに帰属します。</figcaption>
+</figure>
+
 - **Six Flags Qiddiya City：** 絶叫系からファミリー向けまでアトラクションが揃うテーマパーク。高さ・速さ・長さで世界記録を樹立したコースター「Falcon's Flight」が目玉です。
 - **Aquarabia Qiddiya City：** スライダーやアトラクションなど、家族連れや冒険好きが楽しめるウォーターパークです。
 
