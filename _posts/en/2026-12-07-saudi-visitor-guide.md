@@ -322,7 +322,7 @@ Riyadh has modern malls with international and local brands, restaurants, cafés
 
 <p class="place-note">Open all year · Daily, 4:00 PM to 2:00 AM · Free entry</p>
 
-An entertainment destination with restaurants, cafés, games, attractions and areas to stroll. It suits families and all ages, and the atmosphere is liveliest in the evening.
+An entertainment destination with restaurants, cafés, games, attractions and areas to stroll. It suits families and all ages. The best time to visit is in the evening, after your day of work or sightseeing, when the atmosphere is liveliest.
 
 <figure class="post-figure"><img src="/assets/images/blog/saudi-guide/14.webp" alt="Boulevard City at night with its illuminated screens" width="1600" height="1051" loading="lazy"><figcaption>Boulevard City at night — Photo: Thamer</figcaption></figure>
 
